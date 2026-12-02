@@ -1,0 +1,15 @@
+{
+  "question": "John has 4439 strawberries. John went to park. Eve gives 645 oranges to John. In the hospital, it has 158 rulers. Lily gives 429 erasers to John. Lily gives 686 apples to John. Eve went to park too, with 4439 pencils. Lily went to hospital instead. John gives 686 erasers to Eve. Eve moved to hospital later. How many fruits does John have? Give the final numeric answer.",
+  "final_output": "<answer>1074</answer>",
+  "answer": "1074",
+  "seconds": 0.2,
+  "id": "story-validation-35",
+  "reference_answer": "5770",
+  "prediction": "1074",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

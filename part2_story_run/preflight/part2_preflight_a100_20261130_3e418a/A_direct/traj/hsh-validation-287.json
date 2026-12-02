@@ -1,0 +1,15 @@
+{
+  "question": "A tank holds 427 liters. 109 liters are used. How many liters remain? If the answer is not a whole number, round it to 2 decimal places. Show your reasoning step by step.",
+  "final_output": "To find out how many liters remain in the tank after using 109 liters from a total of 427 liters, we need to subtract the amount used from the total amount.\n\nStep 1: Identify the total amount of liters in the tank.\nTotal liters = 427 liters\n\nStep 2: Identify the amount of liters used.\nLiters used = 109 liters\n\nStep 3: Subtract the amount used from the total amount.\nRemaining liters = Total liters - Liters used\nRemaining liters = 427 - 109\n\nStep 4: Perform the subtraction.\n427 - 109 = 318\n\nSince the result is a whole number, no rounding is necessary.\n\n<answer>318.00</answer>",
+  "answer": "318.00",
+  "seconds": 2.2,
+  "id": "hsh-validation-287",
+  "reference_answer": "318",
+  "prediction": "318.00",
+  "correct": true,
+  "reason": "numeric_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

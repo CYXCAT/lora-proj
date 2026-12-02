@@ -1,0 +1,15 @@
+{
+  "question": "Frank has 8697 grapes. Frank went to museum. Henry takes 1270 grapes from Frank. In the library, it has 627 hats. Kyle gives 284 sundresses to Frank. Kyle gives 2811 apples to Frank. Henry went to museum too, with 8697 jeans. Kyle went to library instead. Frank gives 2811 sundresses to Henry. Henry moved to library later. How many fruits does Frank have? Give the final numeric answer.",
+  "final_output": "<answer>2811</answer>",
+  "answer": "2811",
+  "seconds": 0.2,
+  "id": "story-validation-64",
+  "reference_answer": "10238",
+  "prediction": "2811",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

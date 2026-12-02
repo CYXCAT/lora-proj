@@ -1,0 +1,17 @@
+{
+  "question": "What was the death toll of the most intense Atlantic hurricane?",
+  "final_output": "<answer>The Atlantic hurricane with the highest death toll is the Great Hurricane of 1780, which resulted in approximately 22,000 deaths.</answer>",
+  "answer": "The Atlantic hurricane with the highest death toll is the Great Hurricane of 1780, which resulted in approximately 22,000 deaths.",
+  "seconds": 0.6,
+  "id": "bamboogle-44",
+  "reference_answer": [
+    "52"
+  ],
+  "prediction": "The Atlantic hurricane with the highest death toll is the Great Hurricane of 1780, which resulted in approximately 22,000 deaths.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

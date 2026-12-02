@@ -1,0 +1,90 @@
+{
+  "groups": {
+    "A_direct": {
+      "correct": 23,
+      "total": 125,
+      "accuracy": 18.4,
+      "tool_steps": {}
+    },
+    "B_agentflow": {
+      "correct": 51,
+      "total": 125,
+      "accuracy": 40.8,
+      "tool_steps": {
+        "Base_Generator_Tool": {
+          "steps": 16,
+          "success": 16,
+          "empty": 0,
+          "errors": 0,
+          "unknown": 0
+        },
+        "Python_Coder_Tool": {
+          "steps": 3,
+          "success": 3,
+          "empty": 0,
+          "errors": 0,
+          "unknown": 0
+        },
+        "Wikipedia_Search_Tool": {
+          "steps": 820,
+          "success": 808,
+          "empty": 12,
+          "errors": 0,
+          "unknown": 0
+        }
+      }
+    },
+    "C_flow_grpo": {
+      "correct": 44,
+      "total": 125,
+      "accuracy": 35.2,
+      "tool_steps": {
+        "Base_Generator_Tool": {
+          "steps": 21,
+          "success": 21,
+          "empty": 0,
+          "errors": 0,
+          "unknown": 0
+        },
+        "Python_Coder_Tool": {
+          "steps": 7,
+          "success": 7,
+          "empty": 0,
+          "errors": 0,
+          "unknown": 0
+        },
+        "Wikipedia_Search_Tool": {
+          "steps": 825,
+          "success": 809,
+          "empty": 16,
+          "errors": 0,
+          "unknown": 0
+        }
+      }
+    }
+  },
+  "selected_checkpoint": {
+    "selected_step": 5,
+    "checkpoint": "ckpt/part1_10_a100_20261130_ef82b4/step_5",
+    "validation_accuracy": {
+      "5": 0.4,
+      "10": 0.35
+    },
+    "selection_rule": "best accuracy on fixed 20-item validation at steps 5 and 10; ties select step 10",
+    "training_wikipedia_steps": 769,
+    "training_wikipedia_errors": 0,
+    "continuation": "Steps 6\u201310 initialize LoRA from step 5; AdamW and RNG state restarted because previous state was not saved."
+  },
+  "seconds": {
+    "preflight": 4.0,
+    "training": 2277.4,
+    "A_direct": 20.8,
+    "B_agentflow": 1273.4,
+    "C_flow_grpo": 1260.5
+  },
+  "paired_bc": {
+    "C_correct_B_wrong": 6,
+    "B_correct_C_wrong": 13,
+    "mcnemar_exact_p": 0.1670684814453125
+  }
+}

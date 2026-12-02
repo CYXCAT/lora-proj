@@ -1,0 +1,15 @@
+{
+  "question": "Grace has 3193 trucks. Grace went to gym. Iris takes 1837 trucks from Grace. In the library, it has 95 strawberries. Maria gives 606 apples to Grace. Maria gives 1404 balls to Grace. Iris went to gym too, with 3193 bananas. Maria went to library instead. Grace gives 1404 apples to Iris. Iris moved to library later. How many toys does Grace have? Give the final numeric answer.",
+  "final_output": "<answer>0</answer>",
+  "answer": "0",
+  "seconds": 0.2,
+  "id": "story-validation-11",
+  "reference_answer": "2760",
+  "prediction": "0",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

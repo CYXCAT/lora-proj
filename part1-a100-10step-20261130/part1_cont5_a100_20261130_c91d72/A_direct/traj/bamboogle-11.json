@@ -1,0 +1,17 @@
+{
+  "question": "Which Theranos whistleblower is not related to a senior American government official?",
+  "final_output": "<answer>Shannon Kelly</answer>",
+  "answer": "Shannon Kelly",
+  "seconds": 0.2,
+  "id": "bamboogle-11",
+  "reference_answer": [
+    "Erika Cheung"
+  ],
+  "prediction": "Shannon Kelly",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

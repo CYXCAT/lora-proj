@@ -1,0 +1,17 @@
+{
+  "question": "The third largest river (by discharge) in the world is in what countries?",
+  "final_output": "<answer>Brazil, Peru, and Colombia</answer>",
+  "answer": "Brazil, Peru, and Colombia",
+  "seconds": 0.2,
+  "id": "bamboogle-66",
+  "reference_answer": [
+    "India and Bangladesh"
+  ],
+  "prediction": "Brazil, Peru, and Colombia",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

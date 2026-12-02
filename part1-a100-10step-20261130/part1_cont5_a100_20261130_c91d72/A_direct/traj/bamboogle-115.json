@@ -1,0 +1,17 @@
+{
+  "question": "What is the nickname of the easternmost U.S. state?",
+  "final_output": "<answer>The Nickname of the easternmost U.S. state is the \"First State\". This refers to the State of Delaware.</answer>",
+  "answer": "The Nickname of the easternmost U.S. state is the \"First State\". This refers to the State of Delaware.",
+  "seconds": 0.5,
+  "id": "bamboogle-115",
+  "reference_answer": [
+    "Pine Tree State"
+  ],
+  "prediction": "The Nickname of the easternmost U.S. state is the \"First State\". This refers to the State of Delaware.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

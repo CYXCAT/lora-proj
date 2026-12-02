@@ -1,0 +1,17 @@
+{
+  "question": "What is the primary male hormone derived from?",
+  "final_output": "<answer>The primary male hormone, testosterone, is primarily derived from the Leydig cells in the testes.</answer>",
+  "answer": "The primary male hormone, testosterone, is primarily derived from the Leydig cells in the testes.",
+  "seconds": 0.4,
+  "id": "bamboogle-19",
+  "reference_answer": [
+    "cholesterol"
+  ],
+  "prediction": "The primary male hormone, testosterone, is primarily derived from the Leydig cells in the testes.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

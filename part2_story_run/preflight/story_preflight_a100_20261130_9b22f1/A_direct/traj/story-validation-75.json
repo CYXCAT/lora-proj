@@ -1,0 +1,15 @@
+{
+  "question": "Lily has 4143 pencils. Lily went to office. Eve gives 779 rulers to Lily. In the restaurant, it has 205 shirts. Mia gives 723 jeans from Lily. Mia takes 2150 pencils from Lily. Eve went to office too, with 4143 hats. Mia went to restaurant instead. Lily gives 2150 jeans from Eve. Eve moved to restaurant later. How many stationery items does Lily have? Give the final numeric answer.",
+  "final_output": "<answer>2576</answer>",
+  "answer": "2576",
+  "seconds": 0.2,
+  "id": "story-validation-75",
+  "reference_answer": "2772",
+  "prediction": "2576",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

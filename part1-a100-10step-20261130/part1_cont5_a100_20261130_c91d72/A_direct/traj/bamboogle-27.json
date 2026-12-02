@@ -1,0 +1,17 @@
+{
+  "question": "What is the third letter of the top level domain of the military?",
+  "final_output": "<answer>M</answer>",
+  "answer": "M",
+  "seconds": 0.1,
+  "id": "bamboogle-27",
+  "reference_answer": [
+    "l"
+  ],
+  "prediction": "M",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

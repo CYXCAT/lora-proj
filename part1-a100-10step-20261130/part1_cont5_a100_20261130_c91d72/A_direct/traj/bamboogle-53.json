@@ -1,0 +1,17 @@
+{
+  "question": "When was the first location of the world's largest coffeehouse chain opened?",
+  "final_output": "<answer>The first location of the world's largest coffeehouse chain, Starbucks, was opened on October 18, 1971, in Seattle, Washington.</answer>",
+  "answer": "The first location of the world's largest coffeehouse chain, Starbucks, was opened on October 18, 1971, in Seattle, Washington.",
+  "seconds": 0.6,
+  "id": "bamboogle-53",
+  "reference_answer": [
+    "March 30, 1971"
+  ],
+  "prediction": "The first location of the world's largest coffeehouse chain, Starbucks, was opened on October 18, 1971, in Seattle, Washington.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

@@ -1,0 +1,15 @@
+{
+  "question": "Quinn has 7493 cars. Quinn went to restaurant. Riley takes 2895 cars from Quinn. In the school, it has 949 pens. Sam gives 405 pencils to Quinn. Sam takes 243 cars from Quinn. Riley went to restaurant too, with 7493 rulers. Sam went to school instead. Quinn gives 243 pencils from Riley. Riley moved to school later. How many toys does Quinn have? Give the final numeric answer.",
+  "final_output": "<answer>2800</answer>",
+  "answer": "2800",
+  "seconds": 0.2,
+  "id": "story-validation-86",
+  "reference_answer": "4355",
+  "prediction": "2800",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

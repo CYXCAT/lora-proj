@@ -1,0 +1,17 @@
+{
+  "question": "What's the capital of the state that the Space Needle is at?",
+  "final_output": "<answer>Seattle</answer>",
+  "answer": "Seattle",
+  "seconds": 0.1,
+  "id": "bamboogle-113",
+  "reference_answer": [
+    "Olympia"
+  ],
+  "prediction": "Seattle",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

@@ -1,0 +1,15 @@
+{
+  "question": "What is 60% of 227? If the answer is not a whole number, round it to 2 decimal places. Show your reasoning step by step.",
+  "final_output": "To find 60% of 227, you can follow these steps:\n\n1. Convert the percentage to a decimal. 60% is the same as 60/100, which is 0.60.\n2. Multiply 227 by 0.60 to find the part of 227 that corresponds to 60%.\n\n\\[ 227 \\times 0.60 = 136.2 \\]\n\nSince the result is already a whole number, no further rounding is needed. However, if it were not a whole number, we would round it to 2 decimal places.\n\n<answer>136.20</answer>",
+  "answer": "136.20",
+  "seconds": 2.0,
+  "id": "hsh-validation-258",
+  "reference_answer": "136.20",
+  "prediction": "136.20",
+  "correct": true,
+  "reason": "numeric_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

@@ -1,0 +1,17 @@
+{
+  "question": "The material out of which the Great Sphinx of Giza is made of is mainly composed of what mineral?",
+  "final_output": "<answer>calcium carbonate</answer>",
+  "answer": "calcium carbonate",
+  "seconds": 0.2,
+  "id": "bamboogle-24",
+  "reference_answer": [
+    "calcite"
+  ],
+  "prediction": "calcium carbonate",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

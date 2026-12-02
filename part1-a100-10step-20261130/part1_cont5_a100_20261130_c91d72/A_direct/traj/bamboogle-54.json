@@ -1,0 +1,17 @@
+{
+  "question": "Who directed the highest grossing film?",
+  "final_output": "<answer>James Cameron directed \"Avatar,\" which is the highest-grossing film of all time as of 2023.</answer>",
+  "answer": "James Cameron directed \"Avatar,\" which is the highest-grossing film of all time as of 2023.",
+  "seconds": 0.4,
+  "id": "bamboogle-54",
+  "reference_answer": [
+    "James Cameroon"
+  ],
+  "prediction": "James Cameron directed \"Avatar,\" which is the highest-grossing film of all time as of 2023.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

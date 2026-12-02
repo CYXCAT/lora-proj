@@ -1,0 +1,17 @@
+{
+  "question": "What's the capital of the state that the College of William & Mary is in?",
+  "final_output": "<answer>Richmond</answer>",
+  "answer": "Richmond",
+  "seconds": 0.1,
+  "id": "bamboogle-110",
+  "reference_answer": [
+    "Richmond"
+  ],
+  "prediction": "Richmond",
+  "correct": true,
+  "reason": "exact_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

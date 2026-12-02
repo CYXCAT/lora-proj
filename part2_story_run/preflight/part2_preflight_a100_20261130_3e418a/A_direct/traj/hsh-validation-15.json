@@ -1,0 +1,15 @@
+{
+  "question": "If 9 identical items cost $49 in total, what is the cost of one item in dollars? If the answer is not a whole number, round it to 2 decimal places. Show your reasoning step by step.",
+  "final_output": "To find the cost of one item, we need to divide the total cost by the number of items.\n\nStep 1: Identify the total cost and the number of items.\n- Total cost = $49\n- Number of items = 9\n\nStep 2: Divide the total cost by the number of items.\n- Cost per item = Total cost / Number of items\n- Cost per item = $49 / 9\n\nStep 3: Perform the division.\n- $49 / 9 = $5.4444...\n\nStep 4: Round the result to 2 decimal places.\n- Rounding $5.4444... to 2 decimal places gives $5.44.\n\n<answer>$5.44</answer>",
+  "answer": "$5.44",
+  "seconds": 2.2,
+  "id": "hsh-validation-15",
+  "reference_answer": "5.44",
+  "prediction": "$5.44",
+  "correct": true,
+  "reason": "numeric_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

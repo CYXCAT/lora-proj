@@ -1,0 +1,49 @@
+{
+  "correct": 44,
+  "total": 125,
+  "accuracy": 35.2,
+  "run_errors": 0,
+  "empty_answers": 0,
+  "hit_max_steps": 62,
+  "tool_steps": {
+    "Base_Generator_Tool": {
+      "steps": 21,
+      "success": 21,
+      "empty": 0,
+      "errors": 0,
+      "unknown": 0
+    },
+    "Python_Coder_Tool": {
+      "steps": 7,
+      "success": 7,
+      "empty": 0,
+      "errors": 0,
+      "unknown": 0
+    },
+    "Wikipedia_Search_Tool": {
+      "steps": 825,
+      "success": 809,
+      "empty": 16,
+      "errors": 0,
+      "unknown": 0
+    }
+  },
+  "config": {
+    "data": "data/bamboogle_test.jsonl",
+    "mode": "agentflow",
+    "planner": "part1_10_selected",
+    "judge": "llm",
+    "max_steps": 10,
+    "workers": 8,
+    "limit": null,
+    "out": "results/part1_cont5_a100_20261130_c91d72/C_flow_grpo",
+    "llm_base_url": "http://localhost:8000/v1",
+    "base_model": "Qwen/Qwen2.5-7B-Instruct",
+    "judge_model": "base",
+    "tools": [
+      "Base_Generator_Tool",
+      "Python_Coder_Tool",
+      "Wikipedia_Search_Tool"
+    ]
+  }
+}

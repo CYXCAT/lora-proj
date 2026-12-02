@@ -1,0 +1,17 @@
+{
+  "question": "What rocket was used for the mission that landed the first humans on the moon?",
+  "final_output": "<answer>The Saturn V rocket was used for the mission that landed the first humans on the moon.</answer>",
+  "answer": "The Saturn V rocket was used for the mission that landed the first humans on the moon.",
+  "seconds": 0.4,
+  "id": "bamboogle-117",
+  "reference_answer": [
+    "Saturn V"
+  ],
+  "prediction": "The Saturn V rocket was used for the mission that landed the first humans on the moon.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

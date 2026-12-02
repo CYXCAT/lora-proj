@@ -1,0 +1,38 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Operating system and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Model weights, checkpoints and local training output
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+checkpoints/
+ckpt/
+logs/
+*.log
+
+# Generated experiment artifacts
+results/
+rollouts/
+wandb/
+mlruns/
+
+# Documentation
+*.md

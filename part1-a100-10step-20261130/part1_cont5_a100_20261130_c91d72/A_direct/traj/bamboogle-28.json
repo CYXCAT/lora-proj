@@ -1,0 +1,17 @@
+{
+  "question": "In what year was the government department where the internet originated at founded?",
+  "final_output": "<answer>1923</answer>",
+  "answer": "1923",
+  "seconds": 0.2,
+  "id": "bamboogle-28",
+  "reference_answer": [
+    "1947"
+  ],
+  "prediction": "1923",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

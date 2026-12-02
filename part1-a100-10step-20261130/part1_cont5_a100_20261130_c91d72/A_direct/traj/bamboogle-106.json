@@ -1,0 +1,17 @@
+{
+  "question": "When was the anime studio that made Sword Art Online founded?",
+  "final_output": "<answer>2005</answer>",
+  "answer": "2005",
+  "seconds": 0.2,
+  "id": "bamboogle-106",
+  "reference_answer": [
+    "May 9, 2005"
+  ],
+  "prediction": "2005",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

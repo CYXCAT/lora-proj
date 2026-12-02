@@ -1,0 +1,17 @@
+{
+  "question": "When did the president who set the precedent of a two term limit enter office?",
+  "final_output": "<answer>January 20, 1953</answer>",
+  "answer": "January 20, 1953",
+  "seconds": 0.4,
+  "id": "bamboogle-5",
+  "reference_answer": [
+    "April 30, 1789"
+  ],
+  "prediction": "January 20, 1953",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

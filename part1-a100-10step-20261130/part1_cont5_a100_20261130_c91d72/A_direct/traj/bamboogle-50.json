@@ -1,0 +1,17 @@
+{
+  "question": "Who was mayor of New York City when Fiorello H. La Guardia was born?",
+  "final_output": "<answer>The mayor of New York City when Fiorello H. La Guardia was born (January 11, 1882) was William L. Strong.</answer>",
+  "answer": "The mayor of New York City when Fiorello H. La Guardia was born (January 11, 1882) was William L. Strong.",
+  "seconds": 0.6,
+  "id": "bamboogle-50",
+  "reference_answer": [
+    "William Russell Grace"
+  ],
+  "prediction": "The mayor of New York City when Fiorello H. La Guardia was born (January 11, 1882) was William L. Strong.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

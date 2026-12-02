@@ -1,0 +1,17 @@
+{
+  "question": "Who was the second wife of the founder of CNN?",
+  "final_output": "<answer>Christine T. A. Kelly was the second wife of Ted Turner, the founder of CNN.</answer>",
+  "answer": "Christine T. A. Kelly was the second wife of Ted Turner, the founder of CNN.",
+  "seconds": 0.4,
+  "id": "bamboogle-17",
+  "reference_answer": [
+    "Jane Shirley Smith"
+  ],
+  "prediction": "Christine T. A. Kelly was the second wife of Ted Turner, the founder of CNN.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

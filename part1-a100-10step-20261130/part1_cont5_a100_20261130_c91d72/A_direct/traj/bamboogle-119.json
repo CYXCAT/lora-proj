@@ -1,0 +1,17 @@
+{
+  "question": "What is the nickname for the state that Mount Rainier is located in?",
+  "final_output": "<answer>The nickname for the state that Mount Rainier is located in is the \"Evergreen State.\" This nickname belongs to Washington.</answer>",
+  "answer": "The nickname for the state that Mount Rainier is located in is the \"Evergreen State.\" This nickname belongs to Washington.",
+  "seconds": 0.5,
+  "id": "bamboogle-119",
+  "reference_answer": [
+    "Evergreen State"
+  ],
+  "prediction": "The nickname for the state that Mount Rainier is located in is the \"Evergreen State.\" This nickname belongs to Washington.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

@@ -1,0 +1,17 @@
+{
+  "question": "When was the longest bridge in the world opened?",
+  "final_output": "<answer>The Hong Kong-Zhuhai-Macao Bridge, which is currently recognized as the longest sea-crossing bridge in the world, was opened on October 24, 2018.</answer>",
+  "answer": "The Hong Kong-Zhuhai-Macao Bridge, which is currently recognized as the longest sea-crossing bridge in the world, was opened on October 24, 2018.",
+  "seconds": 0.7,
+  "id": "bamboogle-55",
+  "reference_answer": [
+    "30 June 2011"
+  ],
+  "prediction": "The Hong Kong-Zhuhai-Macao Bridge, which is currently recognized as the longest sea-crossing bridge in the world, was opened on October 24, 2018.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

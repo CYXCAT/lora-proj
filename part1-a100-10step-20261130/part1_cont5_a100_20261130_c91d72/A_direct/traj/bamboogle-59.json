@@ -1,0 +1,17 @@
+{
+  "question": "In what year was the tallest lattice tower completed?",
+  "final_output": "<answer>2015</answer>",
+  "answer": "2015",
+  "seconds": 0.2,
+  "id": "bamboogle-59",
+  "reference_answer": [
+    "2012"
+  ],
+  "prediction": "2015",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

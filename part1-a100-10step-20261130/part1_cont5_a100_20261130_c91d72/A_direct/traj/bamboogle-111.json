@@ -1,0 +1,17 @@
+{
+  "question": "What's the capital of the state that Washington University in St. Louis is in?",
+  "final_output": "<answer>St. Louis</answer>",
+  "answer": "St. Louis",
+  "seconds": 0.2,
+  "id": "bamboogle-111",
+  "reference_answer": [
+    "Jefferson City"
+  ],
+  "prediction": "St. Louis",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

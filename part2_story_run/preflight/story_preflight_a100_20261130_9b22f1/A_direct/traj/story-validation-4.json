@@ -1,0 +1,15 @@
+{
+  "question": "Henry has 1722 hats. Henry went to restaurant. Violet gives 1166 sundresses to Henry. In the museum, it has 697 cookies. Quinn gives 767 croissants from Henry. Quinn gives 1839 shirts to Henry. Violet went to restaurant too, with 1722 cakes. Quinn went to museum instead. Henry takes 1839 croissants to Violet. Violet moved to museum later. How many clothes does Henry have? Give the final numeric answer.",
+  "final_output": "<answer>1839</answer>",
+  "answer": "1839",
+  "seconds": 0.2,
+  "id": "story-validation-4",
+  "reference_answer": "4727",
+  "prediction": "1839",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

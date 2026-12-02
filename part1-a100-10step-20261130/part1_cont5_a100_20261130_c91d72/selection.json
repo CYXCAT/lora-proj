@@ -1,0 +1,12 @@
+{
+  "selected_step": 5,
+  "checkpoint": "ckpt/part1_10_a100_20261130_ef82b4/step_5",
+  "validation_accuracy": {
+    "5": 0.4,
+    "10": 0.35
+  },
+  "selection_rule": "best accuracy on fixed 20-item validation at steps 5 and 10; ties select step 10",
+  "training_wikipedia_steps": 769,
+  "training_wikipedia_errors": 0,
+  "continuation": "Steps 6\u201310 initialize LoRA from step 5; AdamW and RNG state restarted because previous state was not saved."
+}

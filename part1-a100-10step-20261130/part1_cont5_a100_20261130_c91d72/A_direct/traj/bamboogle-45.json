@@ -1,0 +1,17 @@
+{
+  "question": "Who was the head of NASA during Apollo 11?",
+  "final_output": "<answer>During the Apollo 11 mission, the head of NASA was Thomas O. Paine.</answer>",
+  "answer": "During the Apollo 11 mission, the head of NASA was Thomas O. Paine.",
+  "seconds": 0.4,
+  "id": "bamboogle-45",
+  "reference_answer": [
+    "Thomas O. Paine"
+  ],
+  "prediction": "During the Apollo 11 mission, the head of NASA was Thomas O. Paine.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

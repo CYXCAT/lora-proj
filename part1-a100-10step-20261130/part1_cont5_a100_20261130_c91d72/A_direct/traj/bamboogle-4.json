@@ -1,0 +1,17 @@
+{
+  "question": "When did the last king from Britain's House of Hanover die?",
+  "final_output": "<answer>1801</answer>",
+  "answer": "1801",
+  "seconds": 0.3,
+  "id": "bamboogle-4",
+  "reference_answer": [
+    "20 June 1837"
+  ],
+  "prediction": "1801",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

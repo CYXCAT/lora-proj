@@ -1,0 +1,17 @@
+{
+  "question": "The most populous city in Punjab is how large (area wise)?",
+  "final_output": "<answer>500.22 square kilometers</answer>",
+  "answer": "500.22 square kilometers",
+  "seconds": 0.2,
+  "id": "bamboogle-42",
+  "reference_answer": [
+    "310 square kilometers"
+  ],
+  "prediction": "500.22 square kilometers",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

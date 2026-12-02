@@ -1,0 +1,15 @@
+{
+  "question": "If 12 identical items cost $69 in total, what is the cost of one item in dollars? If the answer is not a whole number, round it to 2 decimal places. Show your reasoning step by step.",
+  "final_output": "To find the cost of one item, we need to divide the total cost by the number of items.\n\n1. The total cost of 12 items is $69.\n2. We divide $69 by 12 to find the cost of one item.\n\n\\[ \\text{Cost of one item} = \\frac{69}{12} \\]\n\n\\[ \\text{Cost of one item} = 5.75 \\]\n\n<answer>5.75</answer>",
+  "answer": "5.75",
+  "seconds": 1.4,
+  "id": "hsh-validation-44",
+  "reference_answer": "5.75",
+  "prediction": "5.75",
+  "correct": true,
+  "reason": "numeric_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

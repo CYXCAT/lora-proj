@@ -1,0 +1,11 @@
+# GPU box (Linux + CUDA). vLLM pins a compatible torch.
+vllm>=0.8.5
+transformers>=4.51,<5
+peft>=0.15
+openai>=1.60
+datasets
+huggingface_hub
+pandas
+pyarrow
+requests
+matplotlib

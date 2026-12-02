@@ -1,0 +1,17 @@
+{
+  "question": "When did the person who gave the Checkers speech die?",
+  "final_output": "<answer>The person who gave the Checkers speech, Richard Nixon, died on April 22, 1994.</answer>",
+  "answer": "The person who gave the Checkers speech, Richard Nixon, died on April 22, 1994.",
+  "seconds": 0.4,
+  "id": "bamboogle-31",
+  "reference_answer": [
+    "April 22, 1994"
+  ],
+  "prediction": "The person who gave the Checkers speech, Richard Nixon, died on April 22, 1994.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

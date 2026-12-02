@@ -1,0 +1,17 @@
+{
+  "question": "What was the motto of the Olympics that had Fuwa as the mascots?",
+  "final_output": "<answer>The motto of the Olympics that had Fuwa as the mascots was \"One World, One Dream.\" This was for the 2008 Summer Olympics held in Beijing, China.</answer>",
+  "answer": "The motto of the Olympics that had Fuwa as the mascots was \"One World, One Dream.\" This was for the 2008 Summer Olympics held in Beijing, China.",
+  "seconds": 0.6,
+  "id": "bamboogle-124",
+  "reference_answer": [
+    "One World, One Dream"
+  ],
+  "prediction": "The motto of the Olympics that had Fuwa as the mascots was \"One World, One Dream.\" This was for the 2008 Summer Olympics held in Beijing, China.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

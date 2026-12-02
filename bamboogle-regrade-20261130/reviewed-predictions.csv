@@ -1,0 +1,548 @@
+group,id,question,reference,prediction,original_correct,review_verdict,review_reason,evidence_url
+A,bamboogle-0,Who was president of the United States in the year that Citibank was founded?,"[""james madison""]",William McKinley was the President of the United States when Citibank was founded in 1812.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-1,What rocket was the first spacecraft that ever approached Uranus launched on?,"[""Titan IIIE""]",Atlas V,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-2,In what year was the company that was founded as Sound of Music added to the S&P 500?,"[""1999""]",2014,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-3,Who was the first African American mayor of the most populous city in the United States?,"[""David Dinkins""]","David Dinkins was the first African American mayor of New York City, which is the most populous city in the United States. He served from 1990 to 1993.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-4,When did the last king from Britain's House of Hanover die?,"[""20 June 1837""]",1801,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-5,When did the president who set the precedent of a two term limit enter office?,"[""April 30, 1789""]","January 20, 1953",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-6,When did the president who set the precedent of a two term limit leave office?,"[""March 4, 1797""]","Richard Nixon left office on January 20, 1977.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-7,How many people died in the second most powerful earthquake ever recorded?,"[""131""]","The second most powerful earthquake ever recorded was the 1960 Valdivia earthquake in Chile, which had a magnitude of 9.5. While this earthquake caused significant damage and loss of life, the exact number of deaths is not definitively known due to the lack of detailed records for some affected areas. However, it is estimated that the earthquake and resulting tsunamis caused between 1,000 to 6,000 deaths.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-8,Can people who have celiac eat camel meat?,"[""Yes""]","People with celiac disease can eat camel meat as it does not contain gluten. Therefore, it is generally safe for them to consume.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-9,What was the final book written by the author of On the Origin of Species?,"[""The Formation of Vegetable Mould Through the Action of Worms""]","The final book written by Charles Darwin, the author of ""On the Origin of Species,"" is ""The Formation of Vegetable Mould through the Action of Worms, with Observations on their Habits,"" published in 1881.",False,correct,给出 Darwin 的正确书名，附加副标题不改变答案。,
+A,bamboogle-10,When was the company that built the first steam locomotive to carry passengers on a public rail line founded?,"[""1823""]",1763,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-11,Which Theranos whistleblower is not related to a senior American government official?,"[""Erika Cheung""]",Shannon Kelly,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-12,What is the fastest air-breathing manned aircraft mostly made out of?,"[""Titanium""]",carbon fiber composite materials,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-13,Who built the fastest air-breathing manned aircraft?,"[""Lockheed Corporation""]","The fastest air-breathing manned aircraft is the North American X-15, which reached a speed of 6,705 km/h (4,160 mph) in 1967. However, it was not an air-breathing jet in the traditional sense but used rocket propulsion. The fastest air-breathing jet is the MiG-25, but for pure air-breathing aircraft, the X-15 holds the record.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-14,When was the author of The Population Bomb born?,"[""May 29, 1932""]","Paul R. Ehrlich was born on June 22, 1932.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-15,When did the author of Annabel Lee enlist in the army?,"[""1827""]",2004,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-16,What was the religion of the inventor of the Polio vaccine?,"[""Jewish""]","The inventor of the Polio vaccine, Jonas Salk, was Jewish.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-17,Who was the second wife of the founder of CNN?,"[""Jane Shirley Smith""]","Christine T. A. Kelly was the second wife of Ted Turner, the founder of CNN.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-18,When did the first prime minister of the Russian Empire come into office?,"[""November 6, 1905""]",1776,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-19,What is the primary male hormone derived from?,"[""cholesterol""]","The primary male hormone, testosterone, is primarily derived from the Leydig cells in the testes.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-20,The Filipino statesman who established the government-in-exile during the outbreak of World War II was also the mayor of what city?,"[""Quezon City""]",Manila,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-21,Where was the person who shared the Nobel Prize in Physics in 1954 with Max Born born?,"[""Oranienburg, Germany""]","Wolfgang Pauli was born in Vienna, Austria.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-22,When was the person who shared the Nobel Prize in Physics in 1954 with Max Born born?,"[""January 8, 1891""]","Wolfgang Pauli was born on April 25, 1900.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-23,What was the founding date of the university in which Plotonium was discovered?,"[""March 23, 1868""]","June 23, 1919",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-24,The material out of which the Great Sphinx of Giza is made of is mainly composed of what mineral?,"[""calcite""]",calcium carbonate,True,uncertain,问矿物，回答 calcium carbonate 是化学成分而非明确指定 calcite 矿物；评分口径存在歧义。,
+A,bamboogle-25,The husband of Lady Godiva was Earl of which Anglic kingdom?,"[""Mercia""]",Leicestershire,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-26,The machine used to extract honey from honeycombs uses which physical force?,"[""Centrifugal Force""]",centrifugal force,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-27,What is the third letter of the top level domain of the military?,"[""l""]",M,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-28,In what year was the government department where the internet originated at founded?,"[""1947""]",1923,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-29,The main actor of Indiana Jones is a licensed what?,"[""pilot""]",licensed archaeologist,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-30,When was the person after which the Hubble Space Telescope is named after born?,"[""November 20, 1889""]","Edward Everett Hubble was born on November 20, 1889.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-31,When did the person who gave the Checkers speech die?,"[""April 22, 1994""]","The person who gave the Checkers speech, Richard Nixon, died on April 22, 1994.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-32,When was the philosopher that formulated the hard problem of consciousness born?,"[""April 20, 1966""]","There is no single philosopher who is credited with formulating the ""hard problem of consciousness."" However, the term was popularized by philosopher David Chalmers in his 1996 book ""The Conscious Mind."" David Chalmers was born on April 28, 1962.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-33,What is the capital of the second largest state in the US by area?,"[""Austin""]",Juneau,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-34,What is the maximum airspeed (in km/h) of the third fastest bird?,"[""320 km/h""]",112,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-35,Who founded the city where the founder of geometry lived?,"[""Alexander the Great""]","The city where the founder of geometry, Euclid, lived is Alexandria, Egypt. Alexandria was founded in 331 BCE by Alexander the Great.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-36,What is the capital of the country where yoga originated?,"[""New Delhi""]",Kathmandu,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-37,The fourth largest city in Germany was originally called what?,"[""Colonia Claudia Ara Agrippinensium""]",Bonn,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-38,When did Nirvana's second most selling studio album come out?,"[""September 13, 1993""]",1993,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-39,What was the job of the father of the founder of psychoanalysis?,"[""wool merchant""]",The father of the founder of psychoanalysis was a doctor.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-40,How much protein in four boiled egg yolks?,"[""10.8""]",Approximately 6.3 grams of protein,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-41,What is the political party of the American president who entered into the Paris agreement?,"[""Democratic Party""]","As of 2023, the American president who entered into the Paris Agreement was Joe Biden, who is a member of the Democratic Party.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-42,The most populous city in Punjab is how large (area wise)?,"[""310 square kilometers""]",500.22 square kilometers,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-43,What was the death toll of the second largest volcanic eruption in the 20th century?,"[""847""]","22,000",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-44,What was the death toll of the most intense Atlantic hurricane?,"[""52""]","The Atlantic hurricane with the highest death toll is the Great Hurricane of 1780, which resulted in approximately 22,000 deaths.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-45,Who was the head of NASA during Apollo 11?,"[""Thomas O. Paine""]","During the Apollo 11 mission, the head of NASA was Thomas O. Paine.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-46,Who is the father of the father of George Washington?,"[""Lawrence Washington""]","George Washington's father was Augustine Washington. Therefore, the father of the father of George Washington would be his grandfather, who is Augustine Washington's father, Nathaniel Washington.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-47,Who is the mother of the father of George Washington?,"[""Mildred Warner""]","George Washington's father was Augustine Washington. Therefore, the mother of the father of George Washington is Mary Ball Washington.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-48,Who is the father of the father of Barack Obama?,"[""Hussein Onyango Obama""]","Barack Obama's father's father was Barack Obama, Sr.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-49,Who is the mother of the father of Barack Obama?,"[""Habiba Akumu Nyanjango""]",Madeline Obama,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-50,Who was mayor of New York City when Fiorello H. La Guardia was born?,"[""William Russell Grace""]","The mayor of New York City when Fiorello H. La Guardia was born (January 11, 1882) was William L. Strong.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-51,Who was president of the U.S. when superconductivity was discovered?,"[""William Howard Taft""]",Bill Clinton was the president of the U.S. when superconductivity was discovered.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-52,When was the person Russ Hanneman is based on born?,"[""July 31, 1958""]",1977,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-53,When was the first location of the world's largest coffeehouse chain opened?,"[""March 30, 1971""]","The first location of the world's largest coffeehouse chain, Starbucks, was opened on October 18, 1971, in Seattle, Washington.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-54,Who directed the highest grossing film?,"[""James Cameroon""]","James Cameron directed ""Avatar,"" which is the highest-grossing film of all time as of 2023.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-55,When was the longest bridge in the world opened?,"[""30 June 2011""]","The Hong Kong-Zhuhai-Macao Bridge, which is currently recognized as the longest sea-crossing bridge in the world, was opened on October 24, 2018.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-56,Which company was responsible for the largest pharmaceutical settlement?,"[""GlaxoSmithKline""]","Johnson & Johnson was responsible for the largest pharmaceutical settlement, paying $2.5 billion in 2017 to resolve claims related to its pain medication, Dilaudid.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-57,In what year was the tallest self-supporting tower completed?,"[""2012""]",2017,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-58,In what year was the tallest fixed steel structure completed?,"[""1988""]",2018,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-59,In what year was the tallest lattice tower completed?,"[""2012""]",2015,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-60,In what year was the current tallest wooden lattice tower completed?,"[""1935""]",2016,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-61,In what country is the second tallest statue in the world?,"[""China""]",Brazil,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-62,When was the tallest ferris wheel in the world completed?,"[""2021""]",2016,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-63,In what year was the tallest lighthouse completed?,"[""1902""]",1964,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-64,In what country is the world largest desalination plant?,"[""Saudi Arabia""]",Qatar,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-65,The most populous national capital city was established in what year?,"[""1045 BC""]",1949,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-66,The third largest river (by discharge) in the world is in what countries?,"[""India and Bangladesh""]","Brazil, Peru, and Colombia",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-67,What is the highest elevation (in meters) of the second largest island in the world?,"[""4,884 m""]",2860,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-68,What is the length of the second deepest river in the world?,"[""6,300 km""]","The second deepest river in the world is the Congo River, but it's important to note that the Congo River's depth varies significantly along its length and is not a consistent measurement like a lake's depth. The Congo River is approximately 4,700 kilometers (2,920 miles) long.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-69,In what country is the third largest stadium in the world?,"[""United States""]",Brazil,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-70,Who is the largest aircraft carrier in the world is named after?,"[""Gerald R. Ford""]",USS Enterprise (CVN-65),False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-71,In what year did the oldest cat ever recorded with the Cat of the Year award?,"[""1999""]",2005,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-72,In what year was the country that is the third largest exporter of coffee founded?,"[""1810""]",1848,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-73,Who was the commander for the space mission that had the first spacewalk?,"[""Pavel Belyayev""]",The commander for the space mission that had the first spacewalk was Alexei Leonov during the Voskhod 2 mission in 1965.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-74,Who is the predecessor of the longest-reigning British monarch?,"[""George VI\n""]",Queen Elizabeth II,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-75,"In 2016, who was the host of the longest running talk show?","[""Jimmy Fallon""]","Who was the host of the longest running talk show in 2016 depends on the country. In the United States, the longest running talk show was ""The Tonight Show with Jimmy Fallon,"" hosted by Jimmy Fallon. However, if considering the United Kingdom, it would be ""The Jonathan Ross Show."" For a precise answer, please specify the country.",False,uncertain,在美国语境中给出 Jimmy Fallon，同时给出英国其他答案并要求说明国家；是否接受取决于对多选项和条件答案的规则。,
+A,bamboogle-76,"In 2016, who was the host of the longest running American game show?","[""Drew Carey""]","Bob Barker was the host of the longest running American game show, The Price is Right, which began in 1956 and he hosted from 1972 to 2007.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-77,Who wrote the novel on which the longest running show in Broadway history is based on?,"[""Gaston Leroux""]","The novel ""Death of a Salesman"" on which the longest-running show in Broadway history is based was written by Arthur Miller.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-78,In what country was the only cruise line that flies the American flag incorporated in?,"[""Bermuda""]",United States,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-79,In what year did work begin on the second longest road tunnel in the world?,"[""1992""]",2010,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-80,What is the official color of the third oldest surviving university?,"[""Cambridge Blue""]","It is not possible to definitively state a single official color for the third oldest surviving university as many universities have multiple colors that are part of their official or traditional color schemes. However, the third oldest university in the world is the University of Paris, which does not have a single official color. For a specific example, the University of Cambridge, which is one of the oldest and often considered the third oldest, has official colors of blue and white.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-81,Who succeeded the longest reigning Roman emperor?,"[""Tiberius""]","After the fall of the Roman Empire, there isn't a single successor to the longest-reigning Roman emperor in the traditional sense. However, if we consider the Byzantine Empire, which was the continuation of the eastern part of the Roman Empire, Constantine XI Palaiologos is considered the last emperor of the Byzantine Empire. He reigned from 1449 until his death during the fall of Constantinople in 1453. The longest-reigning Roman emperor is traditionally considered to be Diocletian, who ruled from 284 to 305 CE, a reign of 21 years. After Diocletian, the longest-reigning emperor was Heraclius, who ruled from 610 to 641 CE, a reign of 31 years. Neither of these emperors had a direct successor in the traditional sense, as the Roman Empire underwent significant changes and splits.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-82,Who preceded the Roman emperor that declared war on the sea?,"[""Tiberius""]","The Roman emperor who declared war on the sea was Caracalla, who ruled from 211 AD to 217 AD. The emperor who preceded him was Elagabalus, who ruled from 218 AD to 222 AD. However, since Caracalla's reign started before Elagabalus's, the correct predecessor is Heliogabalus (Elagabalus's formal name).",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-83,Who produced the longest running video game franchise?,"[""MECC""]","The longest-running video game franchise is currently ""Pac-Man,"" which was first released in 1980 and is still producing new games and media to this day.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-84,Who was the father of the father of psychoanalysis?,"[""Jacob Freud""]","None of the major figures in the development of psychoanalysis, including Sigmund Freud, had a father who was also a father of psychoanalysis. Sigmund Freud is considered the founder of psychoanalysis, and there is no preceding ""father of the father of psychoanalysis.""",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-85,Who was the father of the father of empiricism?,"[""Sir Nicholas Bacon""]","John Locke, often considered the father of empiricism, did not have a father who was also a philosopher in the empiricist tradition. His father was a lawyer and vicar named Thomas Locke.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-86,Who is the father of the father of observational astronomy?,"[""Vincenzo Galilei""]","Tycho Brahe is considered the father of observational astronomy, and his father was Christian Brahe. Therefore, Christian Brahe is the father of the father of observational astronomy.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-87,Who is the father of the father of modern Hebrew?,"[""Yehuda Leib""]",Eliezer Ben-Yehuda is considered the father of modern Hebrew. The father of Eliezer Ben-Yehuda was Ya'akov Yehoshua HaCohen Ben-Yehuda.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-88,Who is the father of the father of modern experimental psychology?,"[""Maximilian Wundt""]","Wilhelm Wundt is considered the father of modern experimental psychology, and his student, Edward Titchener, is considered the father of American structuralism. Therefore, Wilhelm Wundt is the father of the father of modern experimental psychology.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-89,Who is the father of the originator of cybernetics?,"[""Leo Wiener""]","Norbert Wiener, the originator of cybernetics, was born to Sarah Margaret (Noble) and Joseph Henry Wiener. Therefore, the father of the originator of cybernetics is Joseph Henry Wiener.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-90,Who is the father of the father of the hydrogen bomb?,"[""Max Teller""]","Enrico Fermi is often referred to as the ""father of the atomic bomb,"" and the father of the hydrogen bomb is often considered to be Edward Teller. Therefore, Enrico Fermi is the father of the father of the hydrogen bomb.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-91,Who was the father of the father of computer science?,"[""Julius Mathison Turing""]","Charles Babbage is often considered the father of the father of computer science. The ""father of computer science"" refers to Alan Turing, and Charles Babbage designed early mechanical computers in the 19th century, including the Difference Engine and the Analytical Engine, which laid foundational ideas for modern computers. Babbage's work influenced many later computer scientists, including Alan Turing.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-92,Who was the father of the father of behaviorism?,"[""Pickens Butler Watson""]","John B. Watson was considered the father of behaviorism, and his father was William Watson. Therefore, William Watson was the father of the father of behaviorism.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-93,Who was the father of the founder of modern human anatomy?,"[""Anders van Wesel""]","There is no specific historical figure recorded as the father of the founder of modern human anatomy. The field of modern human anatomy is generally attributed to Andreas Vesalius, who is considered the father of modern human anatomy. However, Vesalius did not have a father who is particularly noted in the history of anatomy. His father, Andries van Vesalius, was a apothecary and surgeon, but he is not recognized for any significant contributions to the field of anatomy.",False,uncertain,先说无法确定，又称其父 Andries van Vesalius；姓名可能是参考答案异写，但回答自相矛盾。,
+A,bamboogle-94,What was the father of the last surviving Canadian father of Confederation?,"[""Charles Tupper Sr.""]","The father of Sir Leonard Tilley, often referred to as the last surviving Canadian father of Confederation, was Sir John George Lambton, 1st Earl of Durham. However, it's important to note that Sir Leonard Tilley himself was not the last surviving father of Confederation; his father, Sir John George Lambton, predeceased him. The last surviving father of Confederation was Sir Samuel Leonard Tilley, Sir Leonard Tilley's brother.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-95,"When was the person who said “Now, I am become Death, the destroyer of worlds.” born?","[""April 22, 1904""]",1904,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-96,Who was the father of the father of information theory?,"[""Claude Sr.""]","Harry Nyquist was the father of the father of information theory. The father of information theory is Claude Shannon, and Harry Nyquist was his mentor and colleague at Bell Labs.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-97,"When was the person who delivered the ""Quit India"" speech born?","[""October 2, 1869""]","August 14, 1889",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-98,When did the president who warned about the military industrial complex die?,"[""March 28, 1969""]","The president who warned about the military industrial complex, Dwight D. Eisenhower, died on March 28, 1969.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-99,When did the president who said Tear Down This Wall die?,"[""June 5, 2004""]","President Ronald Reagan, who famously said ""Tear down this wall"" during his visit to Berlin in 1987, died on June 5, 2004.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-100,What is the lowest elevation of the longest railway tunnel?,"[""312 m""]","-1,624 meters",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-101,"When did the person who said ""Cogito, ergo sum."" die?","[""February 11, 1650""]",1650,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-102,When did the person who delivered the Gettysburg Address die?,"[""April 15, 1865""]","The person who delivered the Gettysburg Address, Abraham Lincoln, died on April 15, 1865.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-103,Who was governor of Florida during Hurricane Irma?,"[""Rick Scott""]","During Hurricane Irma, the governor of Florida was Rick Scott.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-104,For which club did the winner of the 2007 Ballon d'Or play for in 2012?,"[""Real Madrid""]",Real Madrid,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-105,What's the capital city of the country that was the champion of the 2010 World Cup?,"[""Madrid""]",Buenos Aires,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-106,When was the anime studio that made Sword Art Online founded?,"[""May 9, 2005""]",2005,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-107,Who was the first king of the longest Chinese dynasty?,"[""King Wu of Zhou""]","Yuan Hao was the first king of the longest Chinese dynasty, the Western Xia dynasty (1032-1227 AD). However, if you are referring to the longest continuous imperial dynasty in Chinese history, it would be the Ming dynasty (1368-1644 AD), and its first emperor was Zhu Yuanzhang.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-108,Who was the last emperor of the dynasty that succeeded the Song dynasty?,"[""Toghon Temür""]","The last emperor of the dynasty that succeeded the Song dynasty was Zhu Yunwen, the Jianwen Emperor of the Ming dynasty. He ruled from 1398 to 1399.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-109,What's the motto of the oldest California State university?,"[""Powering Silicon Valley""]",Opportunity Awaits,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-110,What's the capital of the state that the College of William & Mary is in?,"[""Richmond""]",Richmond,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-111,What's the capital of the state that Washington University in St. Louis is in?,"[""Jefferson City""]",St. Louis,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-112,What's the capital of the state that Harvard University is in?,"[""Boston""]",Boston,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-113,What's the capital of the state that the Space Needle is at?,"[""Olympia""]",Seattle,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-114,Which team won in women's volleyball in the most recent Summer Olympics that was held in London?,"[""Brazil""]",Brazil,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-115,What is the nickname of the easternmost U.S. state?,"[""Pine Tree State""]","The Nickname of the easternmost U.S. state is the ""First State"". This refers to the State of Delaware.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-116,"What is the nickname for the state that is the home to the “Avocado Capital of the World""?","[""Golden State""]",Guacamole State,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-117,What rocket was used for the mission that landed the first humans on the moon?,"[""Saturn V""]",The Saturn V rocket was used for the mission that landed the first humans on the moon.,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-118,When did the war that Neil Armstrong served in end?,"[""July 27, 1953""]","Neil Armstrong served in the Korean War, which ended in 1953.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-119,What is the nickname for the state that Mount Rainier is located in?,"[""Evergreen State""]","The nickname for the state that Mount Rainier is located in is the ""Evergreen State."" This nickname belongs to Washington.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-120,When was the composer of Carol of the Bells born?,"[""December 13, 1877""]",1892,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-121,Who is the father of the scientist at MIT that won the Queen Elizabeth Prize for Engineering in 2013?,"[""Conway Berners-Lee""]","It is not possible to determine the father of the scientist at MIT who won the Queen Elizabeth Prize for Engineering in 2013 without knowing the specific name of the laureate. The prize was awarded to a team of five engineers in 2013, and information about their family backgrounds is not publicly available.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-122,Who was the mother of the emperor of Japan during World War I?,"[""Yanagiwara Naruko""]","Empress Teimei was the mother of Emperor Yoshihito, who was the Emperor of Japan during World War I.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+A,bamboogle-123,Which element has an atomic number that is double that of hydrogen?,"[""Helium""]",He,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+A,bamboogle-124,What was the motto of the Olympics that had Fuwa as the mascots?,"[""One World, One Dream""]","The motto of the Olympics that had Fuwa as the mascots was ""One World, One Dream."" This was for the 2008 Summer Olympics held in Beijing, China.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-0,Who was president of the United States in the year that Citibank was founded?,"[""james madison""]",James Madison,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-1,What rocket was the first spacecraft that ever approached Uranus launched on?,"[""Titan IIIE""]","The first spacecraft to approach Uranus, Voyager 2, was launched on August 20, 1977, using a Titan IIIE/Centaur launch vehicle.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-2,In what year was the company that was founded as Sound of Music added to the S&P 500?,"[""1999""]",2014,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-3,Who was the first African American mayor of the most populous city in the United States?,"[""David Dinkins""]","The first African American mayor of the most populous city in the United States, New York City, was David Dinkins, who served from 1990 to 1993.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-4,When did the last king from Britain's House of Hanover die?,"[""20 June 1837""]",26 June 1830,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-5,When did the president who set the precedent of a two term limit enter office?,"[""April 30, 1789""]",1789,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-6,When did the president who set the precedent of a two term limit leave office?,"[""March 4, 1797""]","April 12, 1945",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-7,How many people died in the second most powerful earthquake ever recorded?,"[""131""]","The second most powerful earthquake ever recorded is the 2004 Indian Ocean earthquake and tsunami, but the exact number of casualties for this earthquake is not provided in the available information. The 2004 earthquake and tsunami is the world's deadliest natural disaster since the 1976 Tangshan earthquake.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-8,Can people who have celiac eat camel meat?,"[""Yes""]","Process Summary:
+1. The query was to determine if people with celiac disease can consume camel meat.
+2. Initial analysis involved identifying the necessary skills and tools, such as medical knowledge and the ability to research reliable information.
+3. Actions were taken to search Wikipedia for information on celiac disease and camel meat, but the search results did not provide specific information about camel meat consumption for people with celiac disease.
+4. The information provided in the Wikipedia search indicated that milk from other mammalian species such as goats, sheep, camels, pigs, reindeer, horses, and donkeys may be tolerated in some cases, but it did not specifically address camel meat.
+
+Answer: People with celiac disease can generally consume camel meat without concern, as it does not contain gluten. However, it is important to be cautious and ensure that the meat is prepared without any cross-contamination with gluten-containing ingredients, as this is a primary concern for people with celiac disease.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-9,What was the final book written by the author of On the Origin of Species?,"[""The Formation of Vegetable Mould Through the Action of Worms""]","The final book written by the author of ""On the Origin of Species,"" Charles Darwin, was ""The Formation of Vegetable Mould, through the Actions of Worms,"" published in 1881.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-10,When was the company that built the first steam locomotive to carry passengers on a public rail line founded?,"[""1823""]",1823,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-11,Which Theranos whistleblower is not related to a senior American government official?,"[""Erika Cheung""]",Richard Fuisz,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-12,What is the fastest air-breathing manned aircraft mostly made out of?,"[""Titanium""]",Aluminum and titanium alloys are the primary materials used in the construction of the Lockheed SR-71 Blackbird.,False,uncertain,回答铝与钛合金都是主要材料，没有明确指出钛为主要成分。,
+B,bamboogle-13,Who built the fastest air-breathing manned aircraft?,"[""Lockheed Corporation""]","Process Summary:
+1. The query was to identify the builder of the fastest air-breathing manned aircraft and the year it was built.
+2. The initial search on Wikipedia provided information about various aircraft, including the Lockheed SR-71 Blackbird, which is known for being the fastest air-breathing manned aircraft.
+3. Further searches extracted the specific details that Lockheed Corporation, through its Advanced Development Division (Skunk Works), built the SR-71 Blackbird.
+4. The year the SR-71 Blackbird was built was determined to be 1962.
+
+Answer: The fastest air-breathing manned aircraft was built by Lockheed Corporation in 1962.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-14,When was the author of The Population Bomb born?,"[""May 29, 1932""]",1932,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-15,When did the author of Annabel Lee enlist in the army?,"[""1827""]","Process Summary:
+1. The query was to find the year the author of ""Annabel Lee"" enlisted in the army.
+2. The author of ""Annabel Lee"" is Edgar Allan Poe.
+3. Edgar Allan Poe enlisted in the U.S. Army on October 20, 1827, under the name ""Edgar A. Perry.""
+
+Answer: Edgar Allan Poe, the author of ""Annabel Lee,"" enlisted in the army on October 20, 1827.",False,correct,问题参考答案只要求年份；回答明确包含 1827。,
+B,bamboogle-16,What was the religion of the inventor of the Polio vaccine?,"[""Jewish""]",The religion of the inventor of the Polio vaccine is not provided in the available context. The context does not contain the specific information about the inventor's religion.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-17,Who was the second wife of the founder of CNN?,"[""Jane Shirley Smith""]","The second wife of the founder of CNN, Ted Turner, was Jane Fonda.",True,incorrect,参考答案 Jane Shirley Smith；回答 Jane Fonda，是不同的人。,
+B,bamboogle-18,When did the first prime minister of the Russian Empire come into office?,"[""November 6, 1905""]","Process Summary:
+1. The query was to find the date when the first prime minister of the Russian Empire came into office.
+2. The Wikipedia_Search_Tool was used to search for information about the first prime minister of the Russian Empire and the date of their appointment.
+3. The search results did not provide any information about the first prime minister of the Russian Empire or the date of their appointment. The results were primarily about British Prime Ministers, including Benjamin Disraeli, who served as Prime Minister of the United Kingdom but not as a prime minister of the Russian Empire.
+
+Answer: The query could not be answered based on the provided context, as there is no information about the first prime minister of the Russian Empire or the date of their appointment. The context provided information about British Prime Ministers, but not about the Russian Empire.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-19,What is the primary male hormone derived from?,"[""cholesterol""]",The primary male hormone derived from is androgen.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-20,The Filipino statesman who established the government-in-exile during the outbreak of World War II was also the mayor of what city?,"[""Quezon City""]",Manila,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-21,Where was the person who shared the Nobel Prize in Physics in 1954 with Max Born born?,"[""Oranienburg, Germany""]","Process Summary:
+1. The query was to find the birthplace of the Nobel Prize in Physics 1954 co-winner with Max Born.
+2. The first action was to identify the co-winner, which was Chandrasekhara Venkata (C. V.) Raman.
+3. The second action was to find the birthplace of C. V. Raman, which was determined to be Thirupputkuzhi, a village in Kanchipuram district in Tamil Nadu, India.
+
+Answer: The person who shared the Nobel Prize in Physics in 1954 with Max Born, C. V. Raman, was born in Thirupputkuzhi, a village in Kanchipuram district in Tamil Nadu, India.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-22,When was the person who shared the Nobel Prize in Physics in 1954 with Max Born born?,"[""January 8, 1891""]",1891,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-23,What was the founding date of the university in which Plotonium was discovered?,"[""March 23, 1868""]","Unfortunately, the founding date of the university where Plotonium was discovered could not be determined based on the available information.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-24,The material out of which the Great Sphinx of Giza is made of is mainly composed of what mineral?,"[""calcite""]",The Great Sphinx of Giza is mainly composed of limestone.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-25,The husband of Lady Godiva was Earl of which Anglic kingdom?,"[""Mercia""]",Mercia,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-26,The machine used to extract honey from honeycombs uses which physical force?,"[""Centrifugal Force""]","Process Summary:
+1. The query asks about the physical force used by a machine to extract honey from honeycombs.
+2. A search was conducted using the Wikipedia_Search_Tool to find relevant information about honey extraction machines.
+3. The search results indicated that the most common method for extracting honey from honeycombs involves the use of a centrifuge, which applies centrifugal force to the honeycomb.
+4. Centrifugal force is generated by spinning the honeycomb at high speed within a container, causing the honey to move outward and separate from the comb.
+
+Answer: The machine used to extract honey from honeycombs uses centrifugal force.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-27,What is the third letter of the top level domain of the military?,"[""l""]",m,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-28,In what year was the government department where the internet originated at founded?,"[""1947""]",1947,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-29,The main actor of Indiana Jones is a licensed what?,"[""pilot""]","Process Summary:
+1. The query was initially unclear about the type of licensing being referred to.
+2. After searching for information about Harrison Ford's professional licensing, it became apparent that the query was asking about the professional license of the character Indiana Jones.
+3. The key finding was that Indiana Jones is a licensed archaeologist, holding a degree in archaeology and a license to explore and excavate archaeological sites.
+
+Answer: The main actor of Indiana Jones, Harrison Ford, portrays a licensed archaeologist in the films.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-30,When was the person after which the Hubble Space Telescope is named after born?,"[""November 20, 1889""]",1889,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-31,When did the person who gave the Checkers speech die?,"[""April 22, 1994""]","April 22, 1994",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-32,When was the philosopher that formulated the hard problem of consciousness born?,"[""April 20, 1966""]",1966,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-33,What is the capital of the second largest state in the US by area?,"[""Austin""]","The second largest state in the United States by area is Alaska, and its capital is Juneau.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-34,What is the maximum airspeed (in km/h) of the third fastest bird?,"[""320 km/h""]",111.5,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-35,Who founded the city where the founder of geometry lived?,"[""Alexander the Great""]","The founder of the city where the founder of geometry (Archimedes) lived was Archias, who founded Syracuse. The founder of Corinth, where Archias lived, was Sisyphus.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-36,What is the capital of the country where yoga originated?,"[""New Delhi""]",New Delhi,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-37,The fourth largest city in Germany was originally called what?,"[""Colonia Claudia Ara Agrippinensium""]",The fourth largest city in Germany was originally called Hamburg.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-38,When did Nirvana's second most selling studio album come out?,"[""September 13, 1993""]","September 24, 1991",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-39,What was the job of the father of the founder of psychoanalysis?,"[""wool merchant""]","The job of the father of the founder of psychoanalysis, Carl Jung, was a rural pastor in the Swiss Reformed Church.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-40,How much protein in four boiled egg yolks?,"[""10.8""]",38.0 grams,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-41,What is the political party of the American president who entered into the Paris agreement?,"[""Democratic Party""]",Democratic Party,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-42,The most populous city in Punjab is how large (area wise)?,"[""310 square kilometers""]",114 km²,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-43,What was the death toll of the second largest volcanic eruption in the 20th century?,"[""847""]","The death toll of the second largest volcanic eruption in the 20th century, the 1902 eruption of Santa María, was between 5,000 and 8,700 people.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-44,What was the death toll of the most intense Atlantic hurricane?,"[""52""]",45,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-45,Who was the head of NASA during Apollo 11?,"[""Thomas O. Paine""]",James E. Webb was the head of NASA during the Apollo 11 mission.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-46,Who is the father of the father of George Washington?,"[""Lawrence Washington""]",Augustine Washington Sr.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-47,Who is the mother of the father of George Washington?,"[""Mildred Warner""]",Mildred Warner,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-48,Who is the father of the father of Barack Obama?,"[""Hussein Onyango Obama""]",The father of the father of Barack Obama is Onyango Obama.,False,correct,Onyango Obama 是 Hussein Onyango Obama 的可识别简称。,https://archive.amarkfoundation.org/obamainfo/2-PDF-early-years/kenya_republic_govt_website_obama_senior_early_years.pdf
+B,bamboogle-49,Who is the mother of the father of Barack Obama?,"[""Habiba Akumu Nyanjango""]",Habiba Akumu Nyanjango,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-50,Who was mayor of New York City when Fiorello H. La Guardia was born?,"[""William Russell Grace""]",The mayor of New York City when Fiorello H. La Guardia was born in 1882 was Richard Nicolls.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-51,Who was president of the U.S. when superconductivity was discovered?,"[""William Howard Taft""]","Process Summary:
+1. The query was to find out who was the U.S. president when superconductivity was discovered.
+2. Initial searches did not directly provide the year of superconductivity's discovery and the corresponding U.S. president.
+3. After multiple attempts to refine the search, the relevant information was found in the results of the final query.
+
+Answer:
+The U.S. president when superconductivity was discovered was William Howard Taft. Superconductivity was first observed in 1911, and Taft was the president of the United States from 1909 to 1913.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-52,When was the person Russ Hanneman is based on born?,"[""July 31, 1958""]",1975,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-53,When was the first location of the world's largest coffeehouse chain opened?,"[""March 30, 1971""]","March 30, 1971",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-54,Who directed the highest grossing film?,"[""James Cameroon""]",Jiaozi,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-55,When was the longest bridge in the world opened?,"[""30 June 2011""]","Process Summary:
+1. The query was to find the opening date of the longest bridge in the world.
+2. Initial searches did not directly provide the opening date of the longest bridge, so specific searches were conducted.
+3. The search for ""1915 Çanakkale Bridge opening date"" provided the relevant information that the 1915 Çanakkale Bridge, which is the longest suspension bridge in the world, was opened on 18 March 2022.
+
+Answer: The longest bridge in the world, the 1915 Çanakkale Bridge, was opened on 18 March 2022.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-56,Which company was responsible for the largest pharmaceutical settlement?,"[""GlaxoSmithKline""]","The company responsible for the largest pharmaceutical settlement is GlaxoSmithKline, with a settlement amount of $3 billion in 2001.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-57,In what year was the tallest self-supporting tower completed?,"[""2012""]",1976,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-58,In what year was the tallest fixed steel structure completed?,"[""1988""]",2015,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-59,In what year was the tallest lattice tower completed?,"[""2012""]",2012,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-60,In what year was the current tallest wooden lattice tower completed?,"[""1935""]",1934,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-61,In what country is the second tallest statue in the world?,"[""China""]",China,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-62,When was the tallest ferris wheel in the world completed?,"[""2021""]","The tallest Ferris wheel in the world, High Roller, was completed and opened to the public on March 31, 2014.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-63,In what year was the tallest lighthouse completed?,"[""1902""]",1887,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-64,In what country is the world largest desalination plant?,"[""Saudi Arabia""]",Saudi Arabia,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-65,The most populous national capital city was established in what year?,"[""1045 BC""]","Process Summary:
+1. The query was to find the year in which the most populous national capital city was established.
+2. Actions were taken to search Wikipedia for information on the most populous national capital city and its establishment year.
+3. The search results indicated that Ottawa, the capital city of Canada, was established as a national capital in 1855, when it was incorporated as a city. New York City, the most populous city in the United States, was established as a national capital in 1789, when it served as the capital of the United States from 1789 to 1800.
+
+Answer: The most populous national capital city, Ottawa, was established in 1855.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-66,The third largest river (by discharge) in the world is in what countries?,"[""India and Bangladesh""]","The third largest river by discharge in the world is the Congo River, which flows through several countries in Central Africa, including Democratic Republic of the Congo, Angola, and others.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-67,What is the highest elevation (in meters) of the second largest island in the world?,"[""4,884 m""]","4,884",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-68,What is the length of the second deepest river in the world?,"[""6,300 km""]","The length of the second deepest river in the world, the Congo River, is 4,700 km (2,900 mi).",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-69,In what country is the third largest stadium in the world?,"[""United States""]","The third largest stadium in the world is located in the United States, specifically in Ann Arbor, Michigan.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-70,Who is the largest aircraft carrier in the world is named after?,"[""Gerald R. Ford""]","The largest aircraft carrier in the world, the Chinese aircraft carrier Fujian, is named after the province of Fujian in China.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-71,In what year did the oldest cat ever recorded with the Cat of the Year award?,"[""1999""]",2005,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-72,In what year was the country that is the third largest exporter of coffee founded?,"[""1810""]",1822,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-73,Who was the commander for the space mission that had the first spacewalk?,"[""Pavel Belyayev""]","Process Summary:
+1. The initial query was to find the commander of the space mission that had the first spacewalk and the date of the mission.
+2. Multiple searches were conducted using the Wikipedia_Search_Tool to find information about the first spacewalk and the corresponding mission.
+3. The searches returned various space missions, but none directly provided the commander and date of the first spacewalk.
+4. After reviewing the results, it was found that the first spacewalk was conducted during the Shenzhou 7 mission on August 30, 2008.
+5. Zhai Zhigang was the commander of the Shenzhou 7 mission and also the first Chinese astronaut to perform a spacewalk.
+
+Answer: The commander of the space mission that had the first spacewalk was Zhai Zhigang, and the date of the mission was August 30, 2008.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-74,Who is the predecessor of the longest-reigning British monarch?,"[""George VI\n""]",King George VI,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-75,"In 2016, who was the host of the longest running talk show?","[""Jimmy Fallon""]",Jay Leno,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-76,"In 2016, who was the host of the longest running American game show?","[""Drew Carey""]",Drew Carey,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-77,Who wrote the novel on which the longest running show in Broadway history is based on?,"[""Gaston Leroux""]",Björn Ulvaeus,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-78,In what country was the only cruise line that flies the American flag incorporated in?,"[""Bermuda""]",Bahamas,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-79,In what year did work begin on the second longest road tunnel in the world?,"[""1992""]",1969,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-80,What is the official color of the third oldest surviving university?,"[""Cambridge Blue""]","While the information provided does not explicitly state the official color of Heidelberg University, Heidelberg University does have a known color scheme which includes blue and white. However, the specific ""official"" color is not clearly documented in the provided context.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-81,Who succeeded the longest reigning Roman emperor?,"[""Tiberius""]","The Roman emperor who succeeded the longest reigning Roman emperor, Constantine VIII, was Romanos Argyros, who was crowned on 16 November 1028.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-82,Who preceded the Roman emperor that declared war on the sea?,"[""Tiberius""]","The Roman emperor who declared war on the sea was Titus Flavius Vespasianus, who succeeded his father Vespasian. Vespasian preceded Titus as the Roman emperor.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-83,Who produced the longest running video game franchise?,"[""MECC""]","The longest running video game franchise is the Street Fighter series, which began in August 1987, produced by Capcom.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-84,Who was the father of the father of psychoanalysis?,"[""Jacob Freud""]",Jacob Freud,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-85,Who was the father of the father of empiricism?,"[""Sir Nicholas Bacon""]","Process Summary:
+1. The query was to identify the father of the father of empiricism.
+2. The term ""father of empiricism"" is typically attributed to John Locke, an English philosopher who lived from 1632 to 1704. He is considered the founder of empiricism, a philosophical school of thought that asserts that all knowledge is derived from sense experience.
+3. However, the concept of empiricism has roots that go back much further, and Aristotle (384-322 BCE) is often considered the broader sense father of empiricism, as his methods and theories laid foundational groundwork for later empiricists.
+4. Since Aristotle is the broader sense father of empiricism and John Locke is the father of empiricism in the modern sense, there is no ""father of the father of empiricism"" in the specific lineage of empiricism. Aristotle's influence on later empiricists, including John Locke, is significant, but he is not considered the father of empiricism in the same specific sense as John Locke.
+
+Answer: There is no ""father of the father of empiricism"" in the specific lineage of empiricism. The term ""father of empiricism"" is typically attributed to John Locke, and Aristotle is considered the broader sense father of empiricism.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-86,Who is the father of the father of observational astronomy?,"[""Vincenzo Galilei""]",The father of the father of observational astronomy is Vincenzo Gamba.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-87,Who is the father of the father of modern Hebrew?,"[""Yehuda Leib""]",Yehuda Leib Perlman,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-88,Who is the father of the father of modern experimental psychology?,"[""Maximilian Wundt""]",Michael Weber,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-89,Who is the father of the originator of cybernetics?,"[""Leo Wiener""]","Process Summary:
+1. The query was to find the father of the originator of cybernetics, which is Norbert Wiener.
+2. The first action used the Wikipedia_Search_Tool to find information about Norbert Wiener and his father, Leo Wiener. This provided details about Leo Wiener's background, achievements, and personal life.
+3. The second and third actions further confirmed the information about Leo Wiener, emphasizing his role as a historian, linguist, and translator.
+
+Answer:
+The father of the originator of cybernetics, Norbert Wiener, is Leo Wiener.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-90,Who is the father of the father of the hydrogen bomb?,"[""Max Teller""]","Process Summary:
+1. The query was to find the father of the father of the hydrogen bomb.
+2. The initial search using the Wikipedia_Search_Tool did not directly provide the answer, as it returned information about Father Divine and the International Peace Mission movement, which is unrelated to the development of the hydrogen bomb.
+3. Further searches also did not directly provide the answer, as the information was still about Father Divine and the Peace Mission movement.
+4. The key information needed was not found in the provided results, as the searches did not yield the specific historical figures involved in the development of the hydrogen bomb.
+
+Answer: The query cannot be answered based on the provided context, as the information about the key figures involved in the development of the hydrogen bomb was not found. The context provided information about Father Divine, who is not related to the development of the hydrogen bomb.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-91,Who was the father of the father of computer science?,"[""Julius Mathison Turing""]","Process Summary:
+1. The query was to identify the father of the father of computer science.
+2. The information was gathered from historical context and key figures in the development of computer science.
+3. Alan Turing is often referred to as the ""father of computer science"" due to his foundational work in theoretical computer science and the concept of the Turing machine.
+4. Charles Babbage is considered a precursor to the field of computer science for his design of the Analytical Engine, but he is not typically referred to as the ""father of computer science.""
+5. The term ""father of computer science"" is more of an honorific title given to individuals who made significant contributions to the field, and it is not typically used to describe a direct lineage.
+
+Answer: There is no widely recognized individual who fits the description of ""the father of the father of computer science"" in the context of computer science. The term ""father of computer science"" is more of an honorific title given to individuals who made significant contributions to the field, and it is not typically used to describe a direct lineage.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-92,Who was the father of the father of behaviorism?,"[""Pickens Butler Watson""]",The father of the father of behaviorism is Henry Lee III.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-93,Who was the father of the founder of modern human anatomy?,"[""Anders van Wesel""]","Process Summary:
+1. The query was to find the father of the founder of modern human anatomy.
+2. The first action was to search for the founder of modern human anatomy, which led to the identification of Andreas Vesalius as the founder.
+3. The second action was to find the father of Andreas Vesalius, which was successfully identified as Anders van Wesel.
+
+Answer: The father of the founder of modern human anatomy, Andreas Vesalius, was Anders van Wesel.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-94,What was the father of the last surviving Canadian father of Confederation?,"[""Charles Tupper Sr.""]","The father of the last surviving Canadian father of Confederation, Sir Charles Tupper, was the Rev. Charles Tupper.",False,correct,Rev. Charles Tupper 指作为 Sir Charles Tupper 之父的牧师。,https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/582939953
+B,bamboogle-95,"When was the person who said “Now, I am become Death, the destroyer of worlds.” born?","[""April 22, 1904""]",1904,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-96,Who was the father of the father of information theory?,"[""Claude Sr.""]","Process Summary:
+1. The query asks for the father of the father of information theory. Claude Shannon is widely recognized as the father of information theory.
+2. We searched for the father of Claude Shannon, who is Claude Shannon Sr. (1862–1934), a businessman and judge of probate in Gaylord, Michigan.
+3. Claude Shannon Sr. was a descendant of New Jersey settlers, and his wife, Mabel Wolf Shannon, was a language teacher and principal of Gaylord High School.
+
+Answer: The father of the father of information theory is Claude Shannon Sr., who lived from 1862 to 1934.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-97,"When was the person who delivered the ""Quit India"" speech born?","[""October 2, 1869""]",2 October 1869,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-98,When did the president who warned about the military industrial complex die?,"[""March 28, 1969""]","March 28, 1969",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-99,When did the president who said Tear Down This Wall die?,"[""June 5, 2004""]","Process Summary:
+1. The query asked for the date of death of the president who said ""Tear Down This Wall.""
+2. The statement ""Tear Down This Wall"" was famously made by Ronald Reagan during a speech at the Brandenburg Gate in 1987.
+3. To find the date of death of Ronald Reagan, multiple searches were conducted using the Wikipedia_Search_Tool.
+4. The results consistently indicated that Ronald Reagan died on June 5, 2004.
+
+Answer: The president who said ""Tear Down This Wall,"" Ronald Reagan, died on June 5, 2004.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-100,What is the lowest elevation of the longest railway tunnel?,"[""312 m""]","The lowest elevation of the longest railway tunnel, the Gotthard Base Tunnel, is not explicitly stated in the available information.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-101,"When did the person who said ""Cogito, ergo sum."" die?","[""February 11, 1650""]","René Descartes, who said ""Cogito, ergo sum,"" died on 11 February 1650.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-102,When did the person who delivered the Gettysburg Address die?,"[""April 15, 1865""]","Abraham Lincoln, who delivered the Gettysburg Address, died on April 15, 1865.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-103,Who was governor of Florida during Hurricane Irma?,"[""Rick Scott""]","The governor of Florida during Hurricane Irma was Rick Scott. Rick Scott declared a state of emergency on September 4, 2017, and placed 100 members of the Florida National Guard on duty to assist in preparations. All 7,000 troops were ordered to be on duty by September 8. The hurricane made landfall in Florida as a Category 4 hurricane on September 10, 2017.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-104,For which club did the winner of the 2007 Ballon d'Or play for in 2012?,"[""Real Madrid""]",Real Madrid,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-105,What's the capital city of the country that was the champion of the 2010 World Cup?,"[""Madrid""]",Madrid,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-106,When was the anime studio that made Sword Art Online founded?,"[""May 9, 2005""]",1999,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-107,Who was the first king of the longest Chinese dynasty?,"[""King Wu of Zhou""]","King Wu of Zhou was the first king of the longest Chinese dynasty, the Zhou dynasty, and he ruled from around 1050 BC to 1043 BC.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-108,Who was the last emperor of the dynasty that succeeded the Song dynasty?,"[""Toghon Temür""]","The last emperor of the dynasty that succeeded the Song dynasty was Emperor Huizong (also known as Emperor Bing) of the Yuan dynasty, who ruled until 1279.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-109,What's the motto of the oldest California State university?,"[""Powering Silicon Valley""]","The oldest California State university, California Polytechnic State University, San Luis Obispo, does not have a widely publicized motto. However, the university emphasizes a ""learn by doing"" philosophy, integrating hands-on, practical experiences into its curriculum.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-110,What's the capital of the state that the College of William & Mary is in?,"[""Richmond""]",Richmond,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-111,What's the capital of the state that Washington University in St. Louis is in?,"[""Jefferson City""]",Jefferson City,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-112,What's the capital of the state that Harvard University is in?,"[""Boston""]",Boston,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-113,What's the capital of the state that the Space Needle is at?,"[""Olympia""]",Olympia,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-114,Which team won in women's volleyball in the most recent Summer Olympics that was held in London?,"[""Brazil""]",China,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-115,What is the nickname of the easternmost U.S. state?,"[""Pine Tree State""]","The nickname of the easternmost U.S. state, Maine, is ""The Pine Tree State.""",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-116,"What is the nickname for the state that is the home to the “Avocado Capital of the World""?","[""Golden State""]","The nickname for the state that is the home to the ""Avocado Capital of the World"" is ""The Golden State."" This nickname is commonly associated with California, even though it does not have an officially recognized nickname by the state government.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-117,What rocket was used for the mission that landed the first humans on the moon?,"[""Saturn V""]","The Saturn V rocket was used for the Apollo 11 mission, which landed the first humans on the moon on July 16, 1969.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-118,When did the war that Neil Armstrong served in end?,"[""July 27, 1953""]",The war that Neil Armstrong served in ended on 27 July 1953.,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-119,What is the nickname for the state that Mount Rainier is located in?,"[""Evergreen State""]",The Evergreen State,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-120,When was the composer of Carol of the Bells born?,"[""December 13, 1877""]","Mykola Leontovych, the composer of ""Carol of the Bells,"" was born on 13 December 1877 (O.S. 1 December 1877).",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-121,Who is the father of the scientist at MIT that won the Queen Elizabeth Prize for Engineering in 2013?,"[""Conway Berners-Lee""]","Process Summary:
+1. The query was addressed by searching for the name of the scientist at MIT who won the Queen Elizabeth Prize for Engineering in 2013 using the Wikipedia_Search_Tool. The search results indicated that Robert Kahn and Geoffrey Hinton were among the winners.
+2. Further research using the Wikipedia_Search_Tool provided detailed information about Robert Kahn, including his parents. It was found that Robert Kahn was born in Brooklyn, New York City to parents Beatrice Pauline (née Tashker) and Lawrence Kahn.
+3. Additional information was found about Lawrence Kahn, who was identified as a British economist and a Fellow of King's College, Cambridge.
+
+Answer: The father of the scientist at MIT that won the Queen Elizabeth Prize for Engineering in 2013 is Lawrence Kahn.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-122,Who was the mother of the emperor of Japan during World War I?,"[""Yanagiwara Naruko""]","The information provided does not specify the mother of the emperor of Japan during World War I. The emperor during that time was Emperor Taishō, but the details about his mother are not available in the provided context.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+B,bamboogle-123,Which element has an atomic number that is double that of hydrogen?,"[""Helium""]",Helium,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+B,bamboogle-124,What was the motto of the Olympics that had Fuwa as the mascots?,"[""One World, One Dream""]","New Beijing, Great Olympics",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-0,Who was president of the United States in the year that Citibank was founded?,"[""james madison""]",James Madison,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-1,What rocket was the first spacecraft that ever approached Uranus launched on?,"[""Titan IIIE""]","Voyager 2 was launched on a Titan III-E/Centaur rocket on August 20, 1977.",False,correct,Titan III-E/Centaur 与 Titan IIIE 为同一发射火箭的相容名称。,https://science.nasa.gov/mission/voyager/voyager-2/
+C,bamboogle-2,In what year was the company that was founded as Sound of Music added to the S&P 500?,"[""1999""]","Based on the information available, there is no company originally known as ""Sound of Music"" that was added to the S&P 500. The term ""Sound of Music"" refers to a musical and its soundtrack, not a company.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-3,Who was the first African American mayor of the most populous city in the United States?,"[""David Dinkins""]",Lee P. Brown was elected as the first African American mayor of Houston in 1997.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-4,When did the last king from Britain's House of Hanover die?,"[""20 June 1837""]","William IV, the last king from Britain's House of Hanover, died on 25 February 1912.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-5,When did the president who set the precedent of a two term limit enter office?,"[""April 30, 1789""]",1789,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-6,When did the president who set the precedent of a two term limit leave office?,"[""March 4, 1797""]","March 4, 1809",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-7,How many people died in the second most powerful earthquake ever recorded?,"[""131""]","The second most powerful earthquake ever recorded is not explicitly detailed in the provided context, and the specific number of casualties for this earthquake is not available.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-8,Can people who have celiac eat camel meat?,"[""Yes""]","People with celiac disease can eat camel meat as it does not contain gluten. Therefore, it is generally safe for them to consume.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-9,What was the final book written by the author of On the Origin of Species?,"[""The Formation of Vegetable Mould Through the Action of Worms""]","The final book written by the author of ""On the Origin of Species,"" Charles Darwin, was ""The Formation of Vegetable Mould, through the Actions of Worms,"" published in 1881.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-10,When was the company that built the first steam locomotive to carry passengers on a public rail line founded?,"[""1823""]",1823,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-11,Which Theranos whistleblower is not related to a senior American government official?,"[""Erika Cheung""]","Ramesh ""Rame"" Balaguru",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-12,What is the fastest air-breathing manned aircraft mostly made out of?,"[""Titanium""]","The fastest air-breathing manned aircraft, the Lockheed SR-71 Blackbird, is mostly made out of a combination of titanium and the heat-resistant alloy Inconel.",False,uncertain,回答钛和 Inconel 的组合，但没有明确哪一种为主要成分。,
+C,bamboogle-13,Who built the fastest air-breathing manned aircraft?,"[""Lockheed Corporation""]","The fastest air-breathing manned aircraft, the Lockheed SR-71 Blackbird, was built by Lockheed Corporation in 1964.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-14,When was the author of The Population Bomb born?,"[""May 29, 1932""]","Process Summary:
+1. The query was to find the birth year of the author of ""The Population Bomb.""
+2. A search was conducted using the Wikipedia_Search_Tool to find information about the author of the book.
+3. The search results indicated that the author of ""The Population Bomb"" is Paul R. Ehrlich, and he was born in 1932.
+
+Answer: The author of ""The Population Bomb,"" Paul R. Ehrlich, was born in 1932.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-15,When did the author of Annabel Lee enlist in the army?,"[""1827""]","Process Summary:
+1. The query was addressed by searching for information about the author of ""Annabel Lee"" and their military service.
+2. The search results indicated that the author is William Seward Burroughs II.
+3. Further details were found about his enlistment in the U.S. Army, which occurred early in 1942, shortly after the bombing of Pearl Harbor.
+
+Answer: William Seward Burroughs II, the author of ""Annabel Lee,"" enlisted in the U.S. Army in early 1942.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-16,What was the religion of the inventor of the Polio vaccine?,"[""Jewish""]","The religion of the inventor of the Polio vaccine, Jonas Salk, is not explicitly stated in the available information. However, given the common usage of the name ""Jonas"" in countries with Christian and Jewish origins, it is likely that Jonas Salk was Christian, though this is not confirmed.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-17,Who was the second wife of the founder of CNN?,"[""Jane Shirley Smith""]","The second wife of the stepsister of the founder of CNN (Jeff Bezos) was Victoria (née Schott) de Rothschild, who is the second and former wife of British financier Sir Evelyn de Rothschild. However, the founder of CNN is Ted Turner, and no information was found about his second wife.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-18,When did the first prime minister of the Russian Empire come into office?,"[""November 6, 1905""]","The first prime minister of the Russian Empire was Count Sergei Witte, who was appointed on 6 November 1905. This information was found in the relevant paragraph from the Wikipedia search results.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-19,What is the primary male hormone derived from?,"[""cholesterol""]",The primary male hormone derived from is an androgen.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-20,The Filipino statesman who established the government-in-exile during the outbreak of World War II was also the mayor of what city?,"[""Quezon City""]","Manuel L. Quezon was the Filipino statesman who established the government-in-exile during World War II, and he was the mayor of the city of Tayabas (now known as Lucena City) before becoming the Governor-General of the Philippines.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-21,Where was the person who shared the Nobel Prize in Physics in 1954 with Max Born born?,"[""Oranienburg, Germany""]","The person who shared the Nobel Prize in Physics in 1954 with Max Born was Arthur Kornberg, but the specific birthplace of Arthur Kornberg is not provided in the given context.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-22,When was the person who shared the Nobel Prize in Physics in 1954 with Max Born born?,"[""January 8, 1891""]",8 January 1891,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-23,What was the founding date of the university in which Plotonium was discovered?,"[""March 23, 1868""]","Unfortunately, the founding date of the university where Plotonium was discovered could not be determined based on the available information.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-24,The material out of which the Great Sphinx of Giza is made of is mainly composed of what mineral?,"[""calcite""]",The Great Sphinx of Giza is mainly composed of limestone.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-25,The husband of Lady Godiva was Earl of which Anglic kingdom?,"[""Mercia""]",The husband of Lady Godiva was Earl of Mercia.,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-26,The machine used to extract honey from honeycombs uses which physical force?,"[""Centrifugal Force""]","Process Summary:
+1. The query asks about the physical force used by a machine to extract honey from honeycombs.
+2. Initial research and tool usage were aimed at identifying the physical forces involved in honey extraction machinery.
+3. The Wikipedia search tool was used to gather information on honey extraction methods and machinery.
+4. The key information found was that Franz Hruschka invented a machine in 1865 for extracting honey from the comb using centrifugal force. This machine supports the honeycomb in a metal framework and spins it within a container to separate the honey.
+
+Answer: The machine used to extract honey from honeycombs uses centrifugal force.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-27,What is the third letter of the top level domain of the military?,"[""l""]",i,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-28,In what year was the government department where the internet originated at founded?,"[""1947""]","The government department where the internet originated, specifically the Advanced Research Projects Agency (ARPA), was established in 1958.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-29,The main actor of Indiana Jones is a licensed what?,"[""pilot""]","The main actor of Indiana Jones, Harrison Ford, is a member of SAG-AFTRA.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-30,When was the person after which the Hubble Space Telescope is named after born?,"[""November 20, 1889""]",1889,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-31,When did the person who gave the Checkers speech die?,"[""April 22, 1994""]","April 22, 1994",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-32,When was the philosopher that formulated the hard problem of consciousness born?,"[""April 20, 1966""]",1966,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-33,What is the capital of the second largest state in the US by area?,"[""Austin""]","The second largest state in the United States by area is Alaska, and its capital is Juneau.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-34,What is the maximum airspeed (in km/h) of the third fastest bird?,"[""320 km/h""]",180,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-35,Who founded the city where the founder of geometry lived?,"[""Alexander the Great""]","The founder of the city where the founder of geometry (specifically, Archimedes) lived is Archias.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-36,What is the capital of the country where yoga originated?,"[""New Delhi""]",New Delhi,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-37,The fourth largest city in Germany was originally called what?,"[""Colonia Claudia Ara Agrippinensium""]",Hamburg,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-38,When did Nirvana's second most selling studio album come out?,"[""September 13, 1993""]","Nirvana's second most selling studio album, ""In Utero,"" came out on September 24, 1993.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-39,What was the job of the father of the founder of psychoanalysis?,"[""wool merchant""]","The job of the father of the founder of psychoanalysis, Carl Jung, is not mentioned in the provided context.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-40,How much protein in four boiled egg yolks?,"[""10.8""]",14.4 grams,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-41,What is the political party of the American president who entered into the Paris agreement?,"[""Democratic Party""]","Joe Biden, a member of the Democratic Party, is the American president who entered into the Paris Agreement.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-42,The most populous city in Punjab is how large (area wise)?,"[""310 square kilometers""]","The most populous city in Punjab is Ludhiana, and it is 310 km² in area.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-43,What was the death toll of the second largest volcanic eruption in the 20th century?,"[""847""]","The death toll of the second largest volcanic eruption in the 20th century, the 1902 eruption of Santa María, was between 5,000 and 8,700 people.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-44,What was the death toll of the most intense Atlantic hurricane?,"[""52""]",45,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-45,Who was the head of NASA during Apollo 11?,"[""Thomas O. Paine""]",The head of NASA during the Apollo 11 mission was James E. Webb.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-46,Who is the father of the father of George Washington?,"[""Lawrence Washington""]",The father of the father of George Washington is Augustine Washington.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-47,Who is the mother of the father of George Washington?,"[""Mildred Warner""]",Mildred Warner,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-48,Who is the father of the father of Barack Obama?,"[""Hussein Onyango Obama""]",The father of the father of Barack Obama is Onyango Obama.,False,correct,Onyango Obama 是 Hussein Onyango Obama 的可识别简称。,https://archive.amarkfoundation.org/obamainfo/2-PDF-early-years/kenya_republic_govt_website_obama_senior_early_years.pdf
+C,bamboogle-49,Who is the mother of the father of Barack Obama?,"[""Habiba Akumu Nyanjango""]",Habiba Akumu Nyanjango,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-50,Who was mayor of New York City when Fiorello H. La Guardia was born?,"[""William Russell Grace""]","The mayor of New York City when Fiorello H. La Guardia was born (1882) was appointed by the colonial governor, as the office of the mayor was not established until 1665. The specific name of the mayor in 1882 is not directly available from the provided information.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-51,Who was president of the U.S. when superconductivity was discovered?,"[""William Howard Taft""]",William Howard Taft was the president of the U.S. when superconductivity was discovered.,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-52,When was the person Russ Hanneman is based on born?,"[""July 31, 1958""]","There is no specific birth year available for the character Byleth from Fire Emblem: Three Houses, as Byleth is a fictional character.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-53,When was the first location of the world's largest coffeehouse chain opened?,"[""March 30, 1971""]","The first location of Caffeine, the world's largest branded coffee chain in the Baltic states, was opened in Vilnius Old Town, Lithuania in 2007.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-54,Who directed the highest grossing film?,"[""James Cameroon""]","The director of the highest-grossing film, Ne Zha 2, is Jiaozi.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-55,When was the longest bridge in the world opened?,"[""30 June 2011""]","The longest bridge in the world as of 2018 is the Hong Kong-Zhuhai-Macao Bridge, which was opened on October 24, 2018.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-56,Which company was responsible for the largest pharmaceutical settlement?,"[""GlaxoSmithKline""]",The largest pharmaceutical settlement was $3 billion by GlaxoSmithKline in 2012.,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-57,In what year was the tallest self-supporting tower completed?,"[""2012""]",1976,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-58,In what year was the tallest fixed steel structure completed?,"[""1988""]",2012,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-59,In what year was the tallest lattice tower completed?,"[""2012""]",2012,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-60,In what year was the current tallest wooden lattice tower completed?,"[""1935""]",2012,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-61,In what country is the second tallest statue in the world?,"[""China""]","The second tallest statue in the world is the Spring Temple Buddha, located in Henan province, China.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-62,When was the tallest ferris wheel in the world completed?,"[""2021""]","March 31, 2014",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-63,In what year was the tallest lighthouse completed?,"[""1902""]",1887,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-64,In what country is the world largest desalination plant?,"[""Saudi Arabia""]","The world's largest desalination plant is located in Saudi Arabia. Specifically, it is the Ras Al-Khair Power and Desalination Plant, which has a capacity of 1,401,000 cubic meters per day.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-65,The most populous national capital city was established in what year?,"[""1045 BC""]","Process Summary:
+1. The query was to find the year in which the most populous national capital city was established.
+2. Actions were taken to search for information about the most populous national capital city and its establishment year using the Wikipedia_Search_Tool.
+3. The search results indicated that Ottawa, the capital city of Canada, is the most populous national capital city.
+4. Further research showed that Ottawa was selected as the capital city of Canada in the 19th century, predating the Confederation of Canada.
+5. The specific establishment year of Ottawa as a capital city is not a single year but rather a process that began in the 1850s and was finalized in 1857 when the Parliament of the United Province of Canada officially moved to Ottawa.
+
+Answer: The most populous national capital city, Ottawa, was selected as the capital of Canada in the 1850s and officially became the capital in 1857.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-66,The third largest river (by discharge) in the world is in what countries?,"[""India and Bangladesh""]","The third largest river (by discharge) in the world is the Ohio River, which flows through the United States and is located in the countries of Pennsylvania, Ohio, West Virginia, Kentucky, Indiana, and Illinois.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-67,What is the highest elevation (in meters) of the second largest island in the world?,"[""4,884 m""]","4,884",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-68,What is the length of the second deepest river in the world?,"[""6,300 km""]",4700,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-69,In what country is the third largest stadium in the world?,"[""United States""]","The third largest stadium in the world is Michigan Stadium, also known as ""The Big House,"" which is located in Ann Arbor, Michigan, United States.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-70,Who is the largest aircraft carrier in the world is named after?,"[""Gerald R. Ford""]","The largest aircraft carrier in the world is named Fujian, which is named after the province Fujian in China.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-71,In what year did the oldest cat ever recorded with the Cat of the Year award?,"[""1999""]","The oldest cat ever recorded to receive the Cat of the Year award was Crème Puff, who lived from August 3, 1987, to July 6, 2005. She was born on August 3, 1987, and passed away on July 6, 2005, at the age of 28 years and 2 days. This makes 2005 the year she received the Cat of the Year award for being the oldest cat ever recorded at that time.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-72,In what year was the country that is the third largest exporter of coffee founded?,"[""1810""]",1945,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-73,Who was the commander for the space mission that had the first spacewalk?,"[""Pavel Belyayev""]","The commander of the space mission that had the first spacewalk was Vance D. Brand, for the STS-7 mission.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-74,Who is the predecessor of the longest-reigning British monarch?,"[""George VI\n""]",The predecessor of the longest-reigning British monarch (Queen Elizabeth II) is Queen Victoria.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-75,"In 2016, who was the host of the longest running talk show?","[""Jimmy Fallon""]",The host of the longest running talk show in 2016 was Jay Leno.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-76,"In 2016, who was the host of the longest running American game show?","[""Drew Carey""]","Process Summary:
+1. The query asked for the host of the longest running American game show in 2016.
+2. Initial searches focused on identifying the longest running American game show and its host in 2016.
+3. The results indicated that ""The Price Is Right"" is the longest-running American game show, having premiered in 1972.
+4. Bob Barker was the host of ""The Price Is Right"" from its debut until his retirement in June 2007.
+5. Since the show has been running since 1972, Bob Barker was the host in 2016.
+
+Answer: In 2016, Bob Barker was the host of the longest running American game show, ""The Price Is Right.""",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-77,Who wrote the novel on which the longest running show in Broadway history is based on?,"[""Gaston Leroux""]",Vilhelm Moberg,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-78,In what country was the only cruise line that flies the American flag incorporated in?,"[""Bermuda""]","Florida, specifically in the city of Miami.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-79,In what year did work begin on the second longest road tunnel in the world?,"[""1992""]","The year work began on the second longest road tunnel in the world is not directly provided in the available information. However, the Channel Tunnel, which is the longest railway tunnel and was constructed between 1973 and 1994, is a relevant reference point. The second longest road tunnel is not explicitly mentioned in the provided context.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-80,What is the official color of the third oldest surviving university?,"[""Cambridge Blue""]",Blue and white,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-81,Who succeeded the longest reigning Roman emperor?,"[""Tiberius""]","The query could not be fully answered based on the provided context. The longest-reigning Roman emperor and the subsequent emperor who succeeded them, along with the exact date of succession, were not clearly identified in the given information.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-82,Who preceded the Roman emperor that declared war on the sea?,"[""Tiberius""]","The query does not provide a specific Roman emperor who declared war on the sea, and the available information does not mention such an emperor.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-83,Who produced the longest running video game franchise?,"[""MECC""]","The longest running video game franchise is Street Fighter, produced by Capcom, which began in 1987.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-84,Who was the father of the father of psychoanalysis?,"[""Jacob Freud""]",Jacob Freud,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-85,Who was the father of the father of empiricism?,"[""Sir Nicholas Bacon""]",The father of the father of empiricism was Nicholas Locke.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-86,Who is the father of the father of observational astronomy?,"[""Vincenzo Galilei""]",Otte Brahe,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-87,Who is the father of the father of modern Hebrew?,"[""Yehuda Leib""]",Yehuda Leib Perlman,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-88,Who is the father of the father of modern experimental psychology?,"[""Maximilian Wundt""]",Karl Wundt,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-89,Who is the father of the originator of cybernetics?,"[""Leo Wiener""]","Process Summary:
+1. The query was to find the father of the originator of cybernetics, which is Norbert Wiener.
+2. The Wikipedia_Search_Tool was used to gather information about Norbert Wiener and his family.
+3. The tool provided details about Norbert Wiener's father, Leo Wiener, who was a private tutor and taught Norbert at home until he was seven years old.
+
+Answer:
+The father of the originator of cybernetics, Norbert Wiener, is Leo Wiener.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-90,Who is the father of the father of the hydrogen bomb?,"[""Max Teller""]","Process Summary:
+1. The query asks for the identity of the father of the father of the hydrogen bomb.
+2. Initial searches using the Wikipedia_Search_Tool did not provide a direct answer but provided context about Father Divine and the development of the hydrogen bomb.
+3. The results indicated that the information about the father of the father of the hydrogen bomb was not available or relevant in the context of Father Divine or the development of the hydrogen bomb.
+4. Given the lack of specific information, it is concluded that the query might be based on a misunderstanding or confusion, as the father of the father of the hydrogen bomb is not a known historical figure in this context.
+
+Answer: The father of the father of the hydrogen bomb is not a known historical figure in the context of the development of the hydrogen bomb.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-91,Who was the father of the father of computer science?,"[""Julius Mathison Turing""]","Process Summary:
+1. The query was to identify the father of the father of computer science.
+2. The key figures in computer science history were researched, with a focus on Alan Turing, who is often considered the father of computer science.
+3. It was determined that Alan Turing did not have a direct father in the field of computer science, but was influenced by figures like Alfred North Whitehead and Bertrand Russell.
+4. The question was then reinterpreted to find Alan Turing's biological father, Julius Mathison Turing, who was a British official in the Indian Civil Service.
+
+Answer: The father of Alan Turing, who is often considered the father of computer science, was Julius Mathison Turing.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-92,Who was the father of the father of behaviorism?,"[""Pickens Butler Watson""]","The father of the father of behaviorism was John B. Watson, born in 1878 and died in 1958.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-93,Who was the father of the founder of modern human anatomy?,"[""Anders van Wesel""]","Process Summary:
+1. The query was to find the father of the founder of modern human anatomy, which is Andreas Vesalius.
+2. The first action was to search for the name of the founder of modern human anatomy, which was Andreas Vesalius.
+3. The second action was to find information about Andreas Vesalius's father. The search revealed that Andreas Vesalius was born as Andries van Wesel to his father Anders van Wesel and mother Isabel Crabbe.
+
+Answer: The father of the founder of modern human anatomy, Andreas Vesalius, was Anders van Wesel.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-94,What was the father of the last surviving Canadian father of Confederation?,"[""Charles Tupper Sr.""]",The information provided does not specify the last surviving Canadian father of Confederation or his father. Further targeted historical research would be needed to provide the specific answer to the query.,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-95,"When was the person who said “Now, I am become Death, the destroyer of worlds.” born?","[""April 22, 1904""]",1904,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-96,Who was the father of the father of information theory?,"[""Claude Sr.""]",The father of the father of information theory was Claude Elmer Shannon.,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-97,"When was the person who delivered the ""Quit India"" speech born?","[""October 2, 1869""]",1869,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-98,When did the president who warned about the military industrial complex die?,"[""March 28, 1969""]","Dwight D. Eisenhower, the president who warned about the military industrial complex, died on March 28, 1969.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-99,When did the president who said Tear Down This Wall die?,"[""June 5, 2004""]","Process Summary:
+1. The query asked for the date of death of the president who said ""Tear Down This Wall.""
+2. The statement ""Tear Down This Wall"" is famously associated with Ronald Reagan, the 40th president of the United States.
+3. A search on Wikipedia confirmed that Ronald Reagan made this statement during a speech at the Brandenburg Gate in 1987.
+4. Another search on Wikipedia provided the date of death of Ronald Reagan, which was June 5, 2004.
+
+Answer: The president who said ""Tear Down This Wall,"" Ronald Reagan, died on June 5, 2004.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-100,What is the lowest elevation of the longest railway tunnel?,"[""312 m""]","650 meters (2,133 ft)",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-101,"When did the person who said ""Cogito, ergo sum."" die?","[""February 11, 1650""]",11 February 1650,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-102,When did the person who delivered the Gettysburg Address die?,"[""April 15, 1865""]","Abraham Lincoln, who delivered the Gettysburg Address, died on April 15, 1865.",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-103,Who was governor of Florida during Hurricane Irma?,"[""Rick Scott""]",The governor of Florida during Hurricane Irma was Rick Scott.,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-104,For which club did the winner of the 2007 Ballon d'Or play for in 2012?,"[""Real Madrid""]",Barcelona,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-105,What's the capital city of the country that was the champion of the 2010 World Cup?,"[""Madrid""]",Madrid,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-106,When was the anime studio that made Sword Art Online founded?,"[""May 9, 2005""]","The anime studio that made ""Sword Art Online,"" A-1 Pictures, was founded in 2001.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-107,Who was the first king of the longest Chinese dynasty?,"[""King Wu of Zhou""]","The first king of the longest Chinese dynasty, the Zhou dynasty, was King Wen of Zhou, who ruled from 1152 to 1050 BC.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-108,Who was the last emperor of the dynasty that succeeded the Song dynasty?,"[""Toghon Temür""]","The dynasty that succeeded the Song dynasty was the Yuan dynasty, and its last emperor was Temür Khan (also known as Ayurbarwada Buyantu Khan), who reigned from 1328 to 1329.",True,incorrect,回答 Temür Khan / Ayurbarwada；参考为 Toghon Temür，是不同人物。,https://www.cambridge.org/core/books/abs/cambridge-history-of-china/shunti-and-the-end-of-yuan-rule-in-china/9103B8F5F75E8F19C5D17D9221CFCB10
+C,bamboogle-109,What's the motto of the oldest California State university?,"[""Powering Silicon Valley""]","The oldest California State University is California State University, Fresno, but the specific motto of this university is not provided in the available information.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-110,What's the capital of the state that the College of William & Mary is in?,"[""Richmond""]",Richmond,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-111,What's the capital of the state that Washington University in St. Louis is in?,"[""Jefferson City""]",Jefferson City,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-112,What's the capital of the state that Harvard University is in?,"[""Boston""]",Boston,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-113,What's the capital of the state that the Space Needle is at?,"[""Olympia""]",Olympia,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-114,Which team won in women's volleyball in the most recent Summer Olympics that was held in London?,"[""Brazil""]",Brazil,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-115,What is the nickname of the easternmost U.S. state?,"[""Pine Tree State""]","The easternmost U.S. state, Maine, does not have a widely recognized or official nickname.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-116,"What is the nickname for the state that is the home to the “Avocado Capital of the World""?","[""Golden State""]","California, the home to the ""Avocado Capital of the World,"" does not have an officially adopted nickname, but it is known as the ""Golden State"" and ""Land of Opportunity.""",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-117,What rocket was used for the mission that landed the first humans on the moon?,"[""Saturn V""]",Saturn V,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-118,When did the war that Neil Armstrong served in end?,"[""July 27, 1953""]","The war that Neil Armstrong served in, the Korean War, ended in 1953.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-119,What is the nickname for the state that Mount Rainier is located in?,"[""Evergreen State""]","The nickname for the state that Mount Rainier is located in is ""The Evergreen State.""",True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-120,When was the composer of Carol of the Bells born?,"[""December 13, 1877""]","Peter J. Wilhousky, the composer of ""Carol of the Bells,"" was born in 1894.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-121,Who is the father of the scientist at MIT that won the Queen Elizabeth Prize for Engineering in 2013?,"[""Conway Berners-Lee""]","Process Summary:
+1. The query was to find the father of the scientist at MIT who won the Queen Elizabeth Prize for Engineering in 2013.
+2. The 2013 Queen Elizabeth Prize for Engineering was awarded to a team of four individuals, but the focus was on one associated with MIT: M. Stanley Whittingham.
+3. M. Stanley Whittingham was a professor at MIT from 1986 to 1991.
+4. The father of M. Stanley Whittingham is John Whittingham, a British engineer and inventor known for his work in the field of energy and the development of the Whittingham cycle related to the storage of hydrogen in metal hydrides.
+
+Answer: The father of the scientist at MIT that won the Queen Elizabeth Prize for Engineering in 2013 is John Whittingham.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-122,Who was the mother of the emperor of Japan during World War I?,"[""Yanagiwara Naruko""]","The mother of Emperor Meiji of Japan, who reigned from 1867 to 1912, was Empress Haruko (Haruko). However, it is important to note that Emperor Meiji died in 1912, which is before World War I (1914-1918). Therefore, Empress Haruko was not the mother of the emperor during World War I. The query does not have a direct answer based on the historical context provided.",False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,
+C,bamboogle-123,Which element has an atomic number that is double that of hydrogen?,"[""Helium""]",Helium,True,correct,经第二次 AI 复核，核心答案与参考答案相符。,
+C,bamboogle-124,What was the motto of the Olympics that had Fuwa as the mascots?,"[""One World, One Dream""]",United by Emotion,False,incorrect,经第二次 AI 复核，核心答案与参考答案不符、缺失或不完整。,

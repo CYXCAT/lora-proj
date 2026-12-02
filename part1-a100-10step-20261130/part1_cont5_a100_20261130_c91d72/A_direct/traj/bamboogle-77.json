@@ -1,0 +1,17 @@
+{
+  "question": "Who wrote the novel on which the longest running show in Broadway history is based on?",
+  "final_output": "<answer>The novel \"Death of a Salesman\" on which the longest-running show in Broadway history is based was written by Arthur Miller.</answer>",
+  "answer": "The novel \"Death of a Salesman\" on which the longest-running show in Broadway history is based was written by Arthur Miller.",
+  "seconds": 0.5,
+  "id": "bamboogle-77",
+  "reference_answer": [
+    "Gaston Leroux"
+  ],
+  "prediction": "The novel \"Death of a Salesman\" on which the longest-running show in Broadway history is based was written by Arthur Miller.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

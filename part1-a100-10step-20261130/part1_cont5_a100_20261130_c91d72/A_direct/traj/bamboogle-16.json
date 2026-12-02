@@ -1,0 +1,17 @@
+{
+  "question": "What was the religion of the inventor of the Polio vaccine?",
+  "final_output": "<answer>The inventor of the Polio vaccine, Jonas Salk, was Jewish.</answer>",
+  "answer": "The inventor of the Polio vaccine, Jonas Salk, was Jewish.",
+  "seconds": 0.3,
+  "id": "bamboogle-16",
+  "reference_answer": [
+    "Jewish"
+  ],
+  "prediction": "The inventor of the Polio vaccine, Jonas Salk, was Jewish.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

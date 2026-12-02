@@ -1,0 +1,17 @@
+{
+  "question": "How much protein in four boiled egg yolks?",
+  "final_output": "<answer>Approximately 6.3 grams of protein</answer>",
+  "answer": "Approximately 6.3 grams of protein",
+  "seconds": 0.2,
+  "id": "bamboogle-40",
+  "reference_answer": [
+    "10.8"
+  ],
+  "prediction": "Approximately 6.3 grams of protein",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

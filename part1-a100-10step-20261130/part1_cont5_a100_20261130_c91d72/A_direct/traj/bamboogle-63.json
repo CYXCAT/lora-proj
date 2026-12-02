@@ -1,0 +1,17 @@
+{
+  "question": "In what year was the tallest lighthouse completed?",
+  "final_output": "<answer>1964</answer>",
+  "answer": "1964",
+  "seconds": 0.2,
+  "id": "bamboogle-63",
+  "reference_answer": [
+    "1902"
+  ],
+  "prediction": "1964",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

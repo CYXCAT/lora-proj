@@ -1,0 +1,17 @@
+{
+  "question": "When did the person who delivered the Gettysburg Address die?",
+  "final_output": "<answer>The person who delivered the Gettysburg Address, Abraham Lincoln, died on April 15, 1865.</answer>",
+  "answer": "The person who delivered the Gettysburg Address, Abraham Lincoln, died on April 15, 1865.",
+  "seconds": 0.5,
+  "id": "bamboogle-102",
+  "reference_answer": [
+    "April 15, 1865"
+  ],
+  "prediction": "The person who delivered the Gettysburg Address, Abraham Lincoln, died on April 15, 1865.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

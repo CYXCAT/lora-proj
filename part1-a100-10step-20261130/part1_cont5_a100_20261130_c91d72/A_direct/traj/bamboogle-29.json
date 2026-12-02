@@ -1,0 +1,17 @@
+{
+  "question": "The main actor of Indiana Jones is a licensed what?",
+  "final_output": "<answer>licensed archaeologist</answer>",
+  "answer": "licensed archaeologist",
+  "seconds": 0.2,
+  "id": "bamboogle-29",
+  "reference_answer": [
+    "pilot"
+  ],
+  "prediction": "licensed archaeologist",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

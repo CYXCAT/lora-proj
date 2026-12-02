@@ -1,0 +1,15 @@
+{
+  "question": "Maria has 2059 apples. Maria went to museum. Xena gives 2646 grapes to Maria. In the office, it has 381 dolls. Olivia gives 307 trucks from Maria. Olivia gives 1424 oranges to Maria. Xena went to museum too, with 2059 balls. Olivia went to office instead. Maria takes 1424 trucks from Xena. Xena moved to office later. How many fruits does Maria have? Give the final numeric answer.",
+  "final_output": "<answer>2646</answer>",
+  "answer": "2646",
+  "seconds": 0.2,
+  "id": "story-validation-77",
+  "reference_answer": "6129",
+  "prediction": "2646",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

@@ -1,0 +1,17 @@
+{
+  "question": "Who is the father of the father of modern Hebrew?",
+  "final_output": "<answer>Eliezer Ben-Yehuda is considered the father of modern Hebrew. The father of Eliezer Ben-Yehuda was Ya'akov Yehoshua HaCohen Ben-Yehuda.</answer>",
+  "answer": "Eliezer Ben-Yehuda is considered the father of modern Hebrew. The father of Eliezer Ben-Yehuda was Ya'akov Yehoshua HaCohen Ben-Yehuda.",
+  "seconds": 0.7,
+  "id": "bamboogle-87",
+  "reference_answer": [
+    "Yehuda Leib"
+  ],
+  "prediction": "Eliezer Ben-Yehuda is considered the father of modern Hebrew. The father of Eliezer Ben-Yehuda was Ya'akov Yehoshua HaCohen Ben-Yehuda.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

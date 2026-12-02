@@ -1,0 +1,17 @@
+{
+  "question": "In 2016, who was the host of the longest running American game show?",
+  "final_output": "<answer>Bob Barker was the host of the longest running American game show, The Price is Right, which began in 1956 and he hosted from 1972 to 2007.</answer>",
+  "answer": "Bob Barker was the host of the longest running American game show, The Price is Right, which began in 1956 and he hosted from 1972 to 2007.",
+  "seconds": 0.7,
+  "id": "bamboogle-76",
+  "reference_answer": [
+    "Drew Carey"
+  ],
+  "prediction": "Bob Barker was the host of the longest running American game show, The Price is Right, which began in 1956 and he hosted from 1972 to 2007.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

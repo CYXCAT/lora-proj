@@ -1,0 +1,15 @@
+{
+  "question": "Henry has 5890 bananas. Henry went to museum. John gives 1959 oranges to Henry. In the park, it has 613 trucks. Maria takes 247 lego blocks from Henry. Maria gives 1892 strawberries to Henry. John went to museum too, with 5890 dolls. Maria went to park instead. Henry takes 1892 lego blocks from John. John moved to park later. How many fruits does Henry have? Give the final numeric answer.",
+  "final_output": "<answer>3811</answer>",
+  "answer": "3811",
+  "seconds": 0.2,
+  "id": "story-validation-13",
+  "reference_answer": "9741",
+  "prediction": "3811",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

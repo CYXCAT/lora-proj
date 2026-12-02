@@ -1,0 +1,15 @@
+{
+  "question": "A vehicle travels 192 km in 3 hours, then 63 km in 1 hours. What is the average speed for the entire journey in km/h? If the answer is not a whole number, round it to 2 decimal places. Show your reasoning step by step.",
+  "final_output": "To find the average speed for the entire journey, we need to calculate the total distance traveled and the total time taken, then divide the total distance by the total time.\n\n1. **Calculate the total distance:**\n   - Distance for the first part of the journey: 192 km\n   - Distance for the second part of the journey: 63 km\n   - Total distance = 192 km + 63 km = 255 km\n\n2. **Calculate the total time:**\n   - Time for the first part of the journey: 3 hours\n   - Time for the second part of the journey: 1 hour\n   - Total time = 3 hours + 1 hour = 4 hours\n\n3. **Calculate the average speed:**\n   - Average speed = Total distance / Total time\n   - Average speed = 255 km / 4 hours = 63.75 km/h\n\n<answer>63.75</answer>",
+  "answer": "63.75",
+  "seconds": 2.8,
+  "id": "hsh-validation-279",
+  "reference_answer": "63.75",
+  "prediction": "63.75",
+  "correct": true,
+  "reason": "numeric_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

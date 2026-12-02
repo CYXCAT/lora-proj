@@ -1,0 +1,17 @@
+{
+  "question": "What is the political party of the American president who entered into the Paris agreement?",
+  "final_output": "<answer>As of 2023, the American president who entered into the Paris Agreement was Joe Biden, who is a member of the Democratic Party.</answer>",
+  "answer": "As of 2023, the American president who entered into the Paris Agreement was Joe Biden, who is a member of the Democratic Party.",
+  "seconds": 0.5,
+  "id": "bamboogle-41",
+  "reference_answer": [
+    "Democratic Party"
+  ],
+  "prediction": "As of 2023, the American president who entered into the Paris Agreement was Joe Biden, who is a member of the Democratic Party.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

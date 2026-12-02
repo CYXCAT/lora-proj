@@ -1,0 +1,15 @@
+{
+  "question": "A principal of $200 is invested at 6% simple interest per year for 1 years. What is the total interest earned in dollars? If the answer is not a whole number, round it to 2 decimal places. Show your reasoning step by step.",
+  "final_output": "To calculate the total interest earned using simple interest, we use the formula:\n\n\\[ \\text{Interest} = \\text{Principal} \\times \\text{Rate} \\times \\text{Time} \\]\n\nGiven:\n- Principal (\\(P\\)) = $200\n- Rate (\\(R\\)) = 6% per year = 0.06 (as a decimal)\n- Time (\\(T\\)) = 1 year\n\nSubstitute the given values into the formula:\n\n\\[ \\text{Interest} = 200 \\times 0.06 \\times 1 \\]\n\n\\[ \\text{Interest} = 12 \\]\n\nThe total interest earned is $12. Since this is a whole number, no rounding is necessary.\n\n<answer>12.00</answer>",
+  "answer": "12.00",
+  "seconds": 2.3,
+  "id": "hsh-validation-216",
+  "reference_answer": "12",
+  "prediction": "12.00",
+  "correct": true,
+  "reason": "numeric_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

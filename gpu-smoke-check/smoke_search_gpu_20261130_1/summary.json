@@ -1,0 +1,35 @@
+{
+  "correct": 1,
+  "total": 3,
+  "accuracy": 33.33,
+  "run_errors": 0,
+  "empty_answers": 0,
+  "hit_max_steps": 1,
+  "tool_steps": {
+    "Wikipedia_Search_Tool": {
+      "steps": 18,
+      "success": 18,
+      "empty": 0,
+      "errors": 0,
+      "unknown": 0
+    }
+  },
+  "config": {
+    "data": "data/bamboogle_test.jsonl",
+    "mode": "agentflow",
+    "planner": "base",
+    "judge": "llm",
+    "max_steps": 10,
+    "workers": 1,
+    "limit": 3,
+    "out": "results/smoke_search_gpu_20261130_1",
+    "llm_base_url": "http://localhost:8000/v1",
+    "base_model": "Qwen/Qwen2.5-7B-Instruct",
+    "judge_model": "base",
+    "tools": [
+      "Base_Generator_Tool",
+      "Python_Coder_Tool",
+      "Wikipedia_Search_Tool"
+    ]
+  }
+}

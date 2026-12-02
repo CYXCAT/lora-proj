@@ -1,0 +1,17 @@
+{
+  "question": "What is the capital of the country where yoga originated?",
+  "final_output": "<answer>Kathmandu</answer>",
+  "answer": "Kathmandu",
+  "seconds": 0.2,
+  "id": "bamboogle-36",
+  "reference_answer": [
+    "New Delhi"
+  ],
+  "prediction": "Kathmandu",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

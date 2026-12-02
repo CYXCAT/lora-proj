@@ -1,0 +1,17 @@
+{
+  "question": "What is the length of the second deepest river in the world?",
+  "final_output": "<answer>The second deepest river in the world is the Congo River, but it's important to note that the Congo River's depth varies significantly along its length and is not a consistent measurement like a lake's depth. The Congo River is approximately 4,700 kilometers (2,920 miles) long.</answer>",
+  "answer": "The second deepest river in the world is the Congo River, but it's important to note that the Congo River's depth varies significantly along its length and is not a consistent measurement like a lake's depth. The Congo River is approximately 4,700 kilometers (2,920 miles) long.",
+  "seconds": 1.0,
+  "id": "bamboogle-68",
+  "reference_answer": [
+    "6,300 km"
+  ],
+  "prediction": "The second deepest river in the world is the Congo River, but it's important to note that the Congo River's depth varies significantly along its length and is not a consistent measurement like a lake's depth. The Congo River is approximately 4,700 kilometers (2,920 miles) long.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

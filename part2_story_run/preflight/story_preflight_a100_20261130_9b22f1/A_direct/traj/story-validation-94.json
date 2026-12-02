@@ -1,0 +1,15 @@
+{
+  "question": "Maria has 2500 notebooks. Maria went to office. Henry gives 1468 pencils to Maria. In the school, it has 344 strawberries. David gives 195 apples to Maria. David takes 1318 notebooks from Maria. Henry went to office too, with 2500 grapes. David went to school instead. Maria takes 1318 apples to Henry. Henry moved to school later. How many stationery items does Maria have? Give the final numeric answer.",
+  "final_output": "<answer>3520</answer>",
+  "answer": "3520",
+  "seconds": 1.6,
+  "id": "story-validation-94",
+  "reference_answer": "2650",
+  "prediction": "3520",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

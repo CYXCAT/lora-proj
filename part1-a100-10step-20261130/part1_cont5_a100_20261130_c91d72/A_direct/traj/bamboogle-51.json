@@ -1,0 +1,17 @@
+{
+  "question": "Who was president of the U.S. when superconductivity was discovered?",
+  "final_output": "<answer>Bill Clinton was the president of the U.S. when superconductivity was discovered.</answer>",
+  "answer": "Bill Clinton was the president of the U.S. when superconductivity was discovered.",
+  "seconds": 0.3,
+  "id": "bamboogle-51",
+  "reference_answer": [
+    "William Howard Taft"
+  ],
+  "prediction": "Bill Clinton was the president of the U.S. when superconductivity was discovered.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

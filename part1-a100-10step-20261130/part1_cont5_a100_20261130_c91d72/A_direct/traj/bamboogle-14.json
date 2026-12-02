@@ -1,0 +1,17 @@
+{
+  "question": "When was the author of The Population Bomb born?",
+  "final_output": "<answer>Paul R. Ehrlich was born on June 22, 1932.</answer>",
+  "answer": "Paul R. Ehrlich was born on June 22, 1932.",
+  "seconds": 0.4,
+  "id": "bamboogle-14",
+  "reference_answer": [
+    "May 29, 1932"
+  ],
+  "prediction": "Paul R. Ehrlich was born on June 22, 1932.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

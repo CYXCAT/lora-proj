@@ -1,0 +1,17 @@
+{
+  "question": "Who is the father of the originator of cybernetics?",
+  "final_output": "<answer>Norbert Wiener, the originator of cybernetics, was born to Sarah Margaret (Noble) and Joseph Henry Wiener. Therefore, the father of the originator of cybernetics is Joseph Henry Wiener.</answer>",
+  "answer": "Norbert Wiener, the originator of cybernetics, was born to Sarah Margaret (Noble) and Joseph Henry Wiener. Therefore, the father of the originator of cybernetics is Joseph Henry Wiener.",
+  "seconds": 0.8,
+  "id": "bamboogle-89",
+  "reference_answer": [
+    "Leo Wiener"
+  ],
+  "prediction": "Norbert Wiener, the originator of cybernetics, was born to Sarah Margaret (Noble) and Joseph Henry Wiener. Therefore, the father of the originator of cybernetics is Joseph Henry Wiener.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

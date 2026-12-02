@@ -1,0 +1,15 @@
+{
+  "question": "Alice has 1928 grapes. Alice went to office. Kyle gives 1671 oranges to Alice. In the beach, it has 454 sundresses. Ayesha takes 762 jeans to Alice. Ayesha takes 2432 grapes from Alice. Kyle went to office too, with 1928 pants. Ayesha went to beach instead. Alice takes 2432 jeans to Kyle. Kyle moved to beach later. How many fruits does Alice have? Give the final numeric answer.",
+  "final_output": "<answer>1928</answer>",
+  "answer": "1928",
+  "seconds": 1.6,
+  "id": "story-validation-3",
+  "reference_answer": "1167",
+  "prediction": "1928",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

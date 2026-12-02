@@ -1,0 +1,17 @@
+{
+  "question": "Who was governor of Florida during Hurricane Irma?",
+  "final_output": "<answer>During Hurricane Irma, the governor of Florida was Rick Scott.</answer>",
+  "answer": "During Hurricane Irma, the governor of Florida was Rick Scott.",
+  "seconds": 0.3,
+  "id": "bamboogle-103",
+  "reference_answer": [
+    "Rick Scott"
+  ],
+  "prediction": "During Hurricane Irma, the governor of Florida was Rick Scott.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

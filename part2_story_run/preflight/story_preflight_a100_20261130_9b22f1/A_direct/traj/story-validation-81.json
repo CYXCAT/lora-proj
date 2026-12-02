@@ -1,0 +1,15 @@
+{
+  "question": "Iris has 6424 cakes. Iris went to gym. Olivia gives 1748 muffins to Iris. In the restaurant, it has 587 grapes. Eve takes 824 strawberries from Iris. Eve gives 2694 brownies to Iris. Olivia went to gym too, with 6424 apples. Eve went to restaurant instead. Iris takes 2694 strawberries from Olivia. Olivia moved to restaurant later. How many pastries does Iris have? Give the final numeric answer.",
+  "final_output": "<answer>4010</answer>",
+  "answer": "4010",
+  "seconds": 1.6,
+  "id": "story-validation-81",
+  "reference_answer": "10866",
+  "prediction": "4010",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

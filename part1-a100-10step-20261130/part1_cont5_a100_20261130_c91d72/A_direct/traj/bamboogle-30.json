@@ -1,0 +1,17 @@
+{
+  "question": "When was the person after which the Hubble Space Telescope is named after born?",
+  "final_output": "<answer>Edward Everett Hubble was born on November 20, 1889.</answer>",
+  "answer": "Edward Everett Hubble was born on November 20, 1889.",
+  "seconds": 0.4,
+  "id": "bamboogle-30",
+  "reference_answer": [
+    "November 20, 1889"
+  ],
+  "prediction": "Edward Everett Hubble was born on November 20, 1889.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

@@ -1,0 +1,15 @@
+{
+  "question": "Henry has 3159 pencils. Henry went to hospital. Riley takes 1575 pencils from Henry. In the store, it has 525 jeans. Will gives 311 pants to Henry. Will takes 368 pencils from Henry. Riley went to hospital too, with 3159 hats. Will went to store instead. Henry gives 368 pants to Riley. Riley moved to store later. How many stationery items does Henry have? Give the final numeric answer.",
+  "final_output": "<answer>1471</answer>",
+  "answer": "1471",
+  "seconds": 0.2,
+  "id": "story-validation-31",
+  "reference_answer": "1216",
+  "prediction": "1471",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

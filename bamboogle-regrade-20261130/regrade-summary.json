@@ -1,0 +1,44 @@
+{
+  "groups": {
+    "A": {
+      "total": 125,
+      "original_correct": 23,
+      "confirmed_correct": 23,
+      "confirmed_incorrect": 99,
+      "uncertain": 3,
+      "range": [
+        23,
+        26
+      ]
+    },
+    "B": {
+      "total": 125,
+      "original_correct": 51,
+      "confirmed_correct": 53,
+      "confirmed_incorrect": 71,
+      "uncertain": 1,
+      "range": [
+        53,
+        54
+      ]
+    },
+    "C": {
+      "total": 125,
+      "original_correct": 44,
+      "confirmed_correct": 45,
+      "confirmed_incorrect": 79,
+      "uncertain": 1,
+      "range": [
+        45,
+        46
+      ]
+    }
+  },
+  "confirmed_bc_pairs": 124,
+  "B_only": 13,
+  "C_only": 5,
+  "mcnemar_exact_p_confirmed_pairs": 0.09625244140625,
+  "certain_changes": 8,
+  "uncertain_rows": 5,
+  "method": "Second AI review against provided references; not blinded and not exhaustive independent fact checking. Five uncertain answers excluded from confirmed counts."
+}

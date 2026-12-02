@@ -1,0 +1,17 @@
+{
+  "question": "Where was the person who shared the Nobel Prize in Physics in 1954 with Max Born born?",
+  "final_output": "<answer>Wolfgang Pauli was born in Vienna, Austria.</answer>",
+  "answer": "Wolfgang Pauli was born in Vienna, Austria.",
+  "seconds": 0.3,
+  "id": "bamboogle-21",
+  "reference_answer": [
+    "Oranienburg, Germany"
+  ],
+  "prediction": "Wolfgang Pauli was born in Vienna, Austria.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

@@ -1,0 +1,15 @@
+{
+  "question": "What is 25% of 99? If the answer is not a whole number, round it to 2 decimal places. Show your reasoning step by step.",
+  "final_output": "To find 25% of 99, we can follow these steps:\n\n1. Convert the percentage to a decimal. 25% is the same as 25/100, which is 0.25.\n2. Multiply 99 by 0.25 to find the part that represents 25% of 99.\n   \\[\n   99 \\times 0.25 = 24.75\n   \\]\n\nSince 24.75 is already a whole number when expressed to two decimal places, no further rounding is necessary.\n\n<answer>24.75</answer>",
+  "answer": "24.75",
+  "seconds": 3.0,
+  "id": "hsh-validation-125",
+  "reference_answer": "24.75",
+  "prediction": "24.75",
+  "correct": true,
+  "reason": "numeric_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

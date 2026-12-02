@@ -1,0 +1,15 @@
+{
+  "question": "John has 3125 balls. John went to restaurant. Charlie gives 2817 dolls to John. In the park, it has 820 jeans. Riley gives 408 sundresses from John. Riley gives 1698 lego blocks to John. Charlie went to restaurant too, with 3125 shirts. Riley went to park instead. John takes 1698 sundresses from Charlie. Charlie moved to park later. How many toys does John have? Give the final numeric answer.",
+  "final_output": "<answer>2817</answer>",
+  "answer": "2817",
+  "seconds": 0.2,
+  "id": "story-validation-71",
+  "reference_answer": "7640",
+  "prediction": "2817",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

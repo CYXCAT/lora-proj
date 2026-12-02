@@ -1,0 +1,17 @@
+{
+  "question": "When did the president who set the precedent of a two term limit leave office?",
+  "final_output": "<answer>Richard Nixon left office on January 20, 1977.</answer>",
+  "answer": "Richard Nixon left office on January 20, 1977.",
+  "seconds": 0.5,
+  "id": "bamboogle-6",
+  "reference_answer": [
+    "March 4, 1797"
+  ],
+  "prediction": "Richard Nixon left office on January 20, 1977.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

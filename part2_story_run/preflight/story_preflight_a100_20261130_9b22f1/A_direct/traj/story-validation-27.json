@@ -1,0 +1,15 @@
+{
+  "question": "Iris has 6848 jeans. Iris went to gym. Xena takes 2881 jeans from Iris. In the beach, it has 421 rulers. Quinn gives 566 erasers from Iris. Quinn gives 16 pants to Iris. Xena went to gym too, with 6848 pens. Quinn went to beach instead. Iris takes 16 erasers from Xena. Xena moved to beach later. How many clothes does Iris have? Give the final numeric answer.",
+  "final_output": "<answer>4848</answer>",
+  "answer": "4848",
+  "seconds": 0.2,
+  "id": "story-validation-27",
+  "reference_answer": "3983",
+  "prediction": "4848",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

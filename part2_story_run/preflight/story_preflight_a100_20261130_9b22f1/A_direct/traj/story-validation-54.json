@@ -1,0 +1,15 @@
+{
+  "question": "Sam has 7738 pants. Sam went to hospital. Grace gives 1248 hats to Sam. In the gym, it has 358 balls. Ivy takes 202 cars to Sam. Ivy takes 697 pants from Sam. Grace went to hospital too, with 7738 dolls. Ivy went to gym instead. Sam gives 697 cars to Grace. Grace moved to gym later. How many clothes does Sam have? Give the final numeric answer.",
+  "final_output": "<answer>7738</answer>",
+  "answer": "7738",
+  "seconds": 0.2,
+  "id": "story-validation-54",
+  "reference_answer": "8289",
+  "prediction": "7738",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

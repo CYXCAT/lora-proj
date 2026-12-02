@@ -1,0 +1,15 @@
+{
+  "question": "Maria has 4946 croissants. Maria went to gym. Iris takes 2333 croissants from Maria. In the park, it has 479 jeans. Xena gives 564 sundresses from Maria. Xena takes 2461 croissants from Maria. Iris went to gym too, with 4946 shirts. Xena went to park instead. Maria gives 2461 sundresses to Iris. Iris moved to park later. How many pastries does Maria have? Give the final numeric answer.",
+  "final_output": "<answer>2333</answer>",
+  "answer": "2333",
+  "seconds": 0.2,
+  "id": "story-validation-69",
+  "reference_answer": "152",
+  "prediction": "2333",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

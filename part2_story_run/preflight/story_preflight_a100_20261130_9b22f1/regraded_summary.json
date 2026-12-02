@@ -1,0 +1,27 @@
+{
+  "A_direct": {
+    "correct": 1,
+    "total": 20,
+    "reason_counts": {
+      "numeric_mismatch": 19,
+      "numeric_match": 1
+    }
+  },
+  "B_agentflow": {
+    "correct": 9,
+    "total": 20,
+    "reason_counts": {
+      "numeric_match": 9,
+      "numeric_mismatch": 11
+    }
+  },
+  "C_part1": {
+    "correct": 11,
+    "total": 20,
+    "reason_counts": {
+      "numeric_match": 11,
+      "numeric_mismatch": 8,
+      "unparseable": 1
+    }
+  }
+}

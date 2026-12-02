@@ -1,0 +1,17 @@
+{
+  "question": "When was the person who shared the Nobel Prize in Physics in 1954 with Max Born born?",
+  "final_output": "<answer>Wolfgang Pauli was born on April 25, 1900.</answer>",
+  "answer": "Wolfgang Pauli was born on April 25, 1900.",
+  "seconds": 0.4,
+  "id": "bamboogle-22",
+  "reference_answer": [
+    "January 8, 1891"
+  ],
+  "prediction": "Wolfgang Pauli was born on April 25, 1900.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

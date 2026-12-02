@@ -1,0 +1,17 @@
+{
+  "question": "Who built the fastest air-breathing manned aircraft?",
+  "final_output": "<answer>The fastest air-breathing manned aircraft is the North American X-15, which reached a speed of 6,705 km/h (4,160 mph) in 1967. However, it was not an air-breathing jet in the traditional sense but used rocket propulsion. The fastest air-breathing jet is the MiG-25, but for pure air-breathing aircraft, the X-15 holds the record. </answer>",
+  "answer": "The fastest air-breathing manned aircraft is the North American X-15, which reached a speed of 6,705 km/h (4,160 mph) in 1967. However, it was not an air-breathing jet in the traditional sense but used rocket propulsion. The fastest air-breathing jet is the MiG-25, but for pure air-breathing aircraft, the X-15 holds the record.",
+  "seconds": 1.5,
+  "id": "bamboogle-13",
+  "reference_answer": [
+    "Lockheed Corporation"
+  ],
+  "prediction": "The fastest air-breathing manned aircraft is the North American X-15, which reached a speed of 6,705 km/h (4,160 mph) in 1967. However, it was not an air-breathing jet in the traditional sense but used rocket propulsion. The fastest air-breathing jet is the MiG-25, but for pure air-breathing aircraft, the X-15 holds the record.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

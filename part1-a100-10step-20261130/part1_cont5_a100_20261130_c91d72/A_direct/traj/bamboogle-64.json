@@ -1,0 +1,17 @@
+{
+  "question": "In what country is the world largest desalination plant?",
+  "final_output": "<answer>Qatar</answer>",
+  "answer": "Qatar",
+  "seconds": 0.2,
+  "id": "bamboogle-64",
+  "reference_answer": [
+    "Saudi Arabia"
+  ],
+  "prediction": "Qatar",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

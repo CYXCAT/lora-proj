@@ -1,0 +1,17 @@
+{
+  "question": "Who was the father of the father of behaviorism?",
+  "final_output": "<answer>John B. Watson was considered the father of behaviorism, and his father was William Watson. Therefore, William Watson was the father of the father of behaviorism.</answer>",
+  "answer": "John B. Watson was considered the father of behaviorism, and his father was William Watson. Therefore, William Watson was the father of the father of behaviorism.",
+  "seconds": 0.6,
+  "id": "bamboogle-92",
+  "reference_answer": [
+    "Pickens Butler Watson"
+  ],
+  "prediction": "John B. Watson was considered the father of behaviorism, and his father was William Watson. Therefore, William Watson was the father of the father of behaviorism.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

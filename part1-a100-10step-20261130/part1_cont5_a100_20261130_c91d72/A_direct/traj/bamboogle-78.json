@@ -1,0 +1,17 @@
+{
+  "question": "In what country was the only cruise line that flies the American flag incorporated in?",
+  "final_output": "<answer>United States</answer>",
+  "answer": "United States",
+  "seconds": 0.1,
+  "id": "bamboogle-78",
+  "reference_answer": [
+    "Bermuda"
+  ],
+  "prediction": "United States",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

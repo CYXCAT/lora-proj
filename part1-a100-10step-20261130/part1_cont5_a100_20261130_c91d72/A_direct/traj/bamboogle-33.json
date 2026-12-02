@@ -1,0 +1,17 @@
+{
+  "question": "What is the capital of the second largest state in the US by area?",
+  "final_output": "<answer>Juneau</answer>",
+  "answer": "Juneau",
+  "seconds": 0.2,
+  "id": "bamboogle-33",
+  "reference_answer": [
+    "Austin"
+  ],
+  "prediction": "Juneau",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

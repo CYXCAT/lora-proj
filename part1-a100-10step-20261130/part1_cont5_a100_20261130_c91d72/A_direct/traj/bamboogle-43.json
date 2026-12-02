@@ -1,0 +1,17 @@
+{
+  "question": "What was the death toll of the second largest volcanic eruption in the 20th century?",
+  "final_output": "<answer>22,000</answer>",
+  "answer": "22,000",
+  "seconds": 0.2,
+  "id": "bamboogle-43",
+  "reference_answer": [
+    "847"
+  ],
+  "prediction": "22,000",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

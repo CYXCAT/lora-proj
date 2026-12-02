@@ -1,0 +1,15 @@
+{
+  "question": "Grace has 3319 lego blocks. Grace went to school. Bob takes 1195 lego blocks from Grace. In the gym, it has 979 hats. Violet gives 324 sundresses from Grace. Violet gives 2382 balls to Grace. Bob went to school too, with 3319 shirts. Violet went to gym instead. Grace gives 2382 sundresses to Bob. Bob moved to gym later. How many toys does Grace have? Give the final numeric answer.",
+  "final_output": "<answer>1195</answer>",
+  "answer": "1195",
+  "seconds": 0.2,
+  "id": "story-validation-17",
+  "reference_answer": "4506",
+  "prediction": "1195",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

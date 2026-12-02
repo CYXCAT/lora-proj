@@ -1,0 +1,30 @@
+{
+  "dataset": "azminetoushikwasi/math-story-problems",
+  "split": "validation",
+  "seed": 42,
+  "ids": [
+    "story-validation-81",
+    "story-validation-14",
+    "story-validation-3",
+    "story-validation-94",
+    "story-validation-35",
+    "story-validation-31",
+    "story-validation-28",
+    "story-validation-17",
+    "story-validation-13",
+    "story-validation-86",
+    "story-validation-69",
+    "story-validation-11",
+    "story-validation-75",
+    "story-validation-54",
+    "story-validation-4",
+    "story-validation-27",
+    "story-validation-29",
+    "story-validation-64",
+    "story-validation-77",
+    "story-validation-71"
+  ],
+  "validation_sha256": "e6b3fd7b74b11f5c399186d4abdc85704bb22471bb68d20f89cfdb1568d7eccc",
+  "part1_checkpoint": "ckpt/part1_10_a100_20261130_ef82b4/step_5",
+  "part1_alias": "part1_selected_p2"
+}

@@ -1,0 +1,17 @@
+{
+  "question": "In what year was the current tallest wooden lattice tower completed?",
+  "final_output": "<answer>2016</answer>",
+  "answer": "2016",
+  "seconds": 0.2,
+  "id": "bamboogle-60",
+  "reference_answer": [
+    "1935"
+  ],
+  "prediction": "2016",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

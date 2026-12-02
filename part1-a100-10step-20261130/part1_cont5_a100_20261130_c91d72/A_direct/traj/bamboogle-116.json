@@ -1,0 +1,17 @@
+{
+  "question": "What is the nickname for the state that is the home to the “Avocado Capital of the World\"?",
+  "final_output": "<answer>Guacamole State</answer>",
+  "answer": "Guacamole State",
+  "seconds": 0.2,
+  "id": "bamboogle-116",
+  "reference_answer": [
+    "Golden State"
+  ],
+  "prediction": "Guacamole State",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

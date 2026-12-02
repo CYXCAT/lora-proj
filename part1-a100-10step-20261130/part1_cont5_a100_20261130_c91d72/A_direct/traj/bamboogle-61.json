@@ -1,0 +1,17 @@
+{
+  "question": "In what country is the second tallest statue in the world?",
+  "final_output": "<answer>Brazil</answer>",
+  "answer": "Brazil",
+  "seconds": 0.1,
+  "id": "bamboogle-61",
+  "reference_answer": [
+    "China"
+  ],
+  "prediction": "Brazil",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

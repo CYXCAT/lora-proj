@@ -1,0 +1,15 @@
+{
+  "question": "What is 10% of 453? If the answer is not a whole number, round it to 2 decimal places. Show your reasoning step by step.",
+  "final_output": "To find 10% of 453, you can follow these steps:\n\n1. Convert the percentage to a decimal. 10% is equivalent to 0.10.\n2. Multiply 453 by 0.10.\n\n\\[ 453 \\times 0.10 = 45.30 \\]\n\nSince 45.30 is already a whole number when expressed to two decimal places, no further rounding is necessary.\n\n<answer>45.30</answer>",
+  "answer": "45.30",
+  "seconds": 1.5,
+  "id": "hsh-validation-47",
+  "reference_answer": "45.30",
+  "prediction": "45.30",
+  "correct": true,
+  "reason": "numeric_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

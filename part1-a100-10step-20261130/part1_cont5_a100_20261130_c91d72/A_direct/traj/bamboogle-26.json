@@ -1,0 +1,17 @@
+{
+  "question": "The machine used to extract honey from honeycombs uses which physical force?",
+  "final_output": "<answer>centrifugal force</answer>",
+  "answer": "centrifugal force",
+  "seconds": 0.2,
+  "id": "bamboogle-26",
+  "reference_answer": [
+    "Centrifugal Force"
+  ],
+  "prediction": "centrifugal force",
+  "correct": true,
+  "reason": "exact_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

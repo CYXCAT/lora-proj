@@ -1,0 +1,15 @@
+{
+  "question": "Frank has 6953 apples. Frank went to restaurant. Henry gives 1047 oranges to Frank. In the hospital, it has 841 notebooks. Charlie gives 26 pens to Frank. Charlie takes 1097 apples from Frank. Henry went to restaurant too, with 6953 pencils. Charlie went to hospital instead. Frank takes 1097 pens from Henry. Henry moved to hospital later. How many fruits does Frank have? Give the final numeric answer.",
+  "final_output": "<answer>6953 + 1047 - 1097 = 6903</answer>",
+  "answer": "6953 + 1047 - 1097 = 6903",
+  "seconds": 0.4,
+  "id": "story-validation-29",
+  "reference_answer": "6903",
+  "prediction": "6953 + 1047 - 1097 = 6903",
+  "correct": false,
+  "reason": "unparseable",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

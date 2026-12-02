@@ -1,0 +1,27 @@
+{
+  "correct": 20,
+  "total": 20,
+  "accuracy": 100.0,
+  "run_errors": 0,
+  "empty_answers": 0,
+  "hit_max_steps": 0,
+  "tool_steps": {},
+  "config": {
+    "data": "results/part2_preflight_a100_20261130_3e418a/validation-sample.jsonl",
+    "mode": "direct",
+    "planner": "base",
+    "judge": "numeric",
+    "max_steps": 10,
+    "workers": 4,
+    "limit": null,
+    "out": "results/part2_preflight_a100_20261130_3e418a/A_direct",
+    "llm_base_url": "http://localhost:8000/v1",
+    "base_model": "Qwen/Qwen2.5-7B-Instruct",
+    "judge_model": "base",
+    "tools": [
+      "Base_Generator_Tool",
+      "Python_Coder_Tool",
+      "Wikipedia_Search_Tool"
+    ]
+  }
+}

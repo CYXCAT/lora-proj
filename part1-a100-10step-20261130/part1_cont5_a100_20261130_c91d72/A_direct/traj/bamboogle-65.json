@@ -1,0 +1,17 @@
+{
+  "question": "The most populous national capital city was established in what year?",
+  "final_output": "<answer>1949</answer>",
+  "answer": "1949",
+  "seconds": 0.2,
+  "id": "bamboogle-65",
+  "reference_answer": [
+    "1045 BC"
+  ],
+  "prediction": "1949",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

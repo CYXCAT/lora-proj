@@ -1,0 +1,17 @@
+{
+  "question": "When was the tallest ferris wheel in the world completed?",
+  "final_output": "<answer>2016</answer>",
+  "answer": "2016",
+  "seconds": 0.2,
+  "id": "bamboogle-62",
+  "reference_answer": [
+    "2021"
+  ],
+  "prediction": "2016",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

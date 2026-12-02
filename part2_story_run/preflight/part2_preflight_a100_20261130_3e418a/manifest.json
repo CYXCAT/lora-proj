@@ -1,0 +1,30 @@
+{
+  "dataset": "HSH-Intelligence/verified-math-reasoning-3k",
+  "split": "validation",
+  "seed": 42,
+  "ids": [
+    "hsh-validation-57",
+    "hsh-validation-12",
+    "hsh-validation-140",
+    "hsh-validation-125",
+    "hsh-validation-114",
+    "hsh-validation-71",
+    "hsh-validation-52",
+    "hsh-validation-279",
+    "hsh-validation-44",
+    "hsh-validation-216",
+    "hsh-validation-16",
+    "hsh-validation-15",
+    "hsh-validation-47",
+    "hsh-validation-111",
+    "hsh-validation-119",
+    "hsh-validation-258",
+    "hsh-validation-13",
+    "hsh-validation-287",
+    "hsh-validation-101",
+    "hsh-validation-214"
+  ],
+  "validation_sha256": "e4ff1b152266616d41c7183aacc24c4a19b64573afb13ce843863b8578130f95",
+  "part1_checkpoint": "ckpt/part1_10_a100_20261130_ef82b4/step_5",
+  "part1_alias": "part1_selected_p2"
+}

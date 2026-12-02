@@ -1,0 +1,17 @@
+{
+  "question": "In 2016, who was the host of the longest running talk show?",
+  "final_output": "<answer>Who was the host of the longest running talk show in 2016 depends on the country. In the United States, the longest running talk show was \"The Tonight Show with Jimmy Fallon,\" hosted by Jimmy Fallon. However, if considering the United Kingdom, it would be \"The Jonathan Ross Show.\" For a precise answer, please specify the country.</answer>",
+  "answer": "Who was the host of the longest running talk show in 2016 depends on the country. In the United States, the longest running talk show was \"The Tonight Show with Jimmy Fallon,\" hosted by Jimmy Fallon. However, if considering the United Kingdom, it would be \"The Jonathan Ross Show.\" For a precise answer, please specify the country.",
+  "seconds": 1.1,
+  "id": "bamboogle-75",
+  "reference_answer": [
+    "Jimmy Fallon"
+  ],
+  "prediction": "Who was the host of the longest running talk show in 2016 depends on the country. In the United States, the longest running talk show was \"The Tonight Show with Jimmy Fallon,\" hosted by Jimmy Fallon. However, if considering the United Kingdom, it would be \"The Jonathan Ross Show.\" For a precise answer, please specify the country.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

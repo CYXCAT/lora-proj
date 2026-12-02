@@ -1,0 +1,17 @@
+{
+  "question": "When was the person Russ Hanneman is based on born?",
+  "final_output": "<answer>1977</answer>",
+  "answer": "1977",
+  "seconds": 0.2,
+  "id": "bamboogle-52",
+  "reference_answer": [
+    "July 31, 1958"
+  ],
+  "prediction": "1977",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

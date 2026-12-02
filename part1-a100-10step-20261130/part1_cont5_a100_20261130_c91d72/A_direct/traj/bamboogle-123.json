@@ -1,0 +1,17 @@
+{
+  "question": "Which element has an atomic number that is double that of hydrogen?",
+  "final_output": "<answer>He</answer>",
+  "answer": "He",
+  "seconds": 0.1,
+  "id": "bamboogle-123",
+  "reference_answer": [
+    "Helium"
+  ],
+  "prediction": "He",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

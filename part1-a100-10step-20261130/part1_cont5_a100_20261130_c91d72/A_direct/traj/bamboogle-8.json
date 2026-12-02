@@ -1,0 +1,17 @@
+{
+  "question": "Can people who have celiac eat camel meat?",
+  "final_output": "<answer>People with celiac disease can eat camel meat as it does not contain gluten. Therefore, it is generally safe for them to consume. </answer>",
+  "answer": "People with celiac disease can eat camel meat as it does not contain gluten. Therefore, it is generally safe for them to consume.",
+  "seconds": 0.5,
+  "id": "bamboogle-8",
+  "reference_answer": [
+    "Yes"
+  ],
+  "prediction": "People with celiac disease can eat camel meat as it does not contain gluten. Therefore, it is generally safe for them to consume.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

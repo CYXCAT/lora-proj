@@ -1,0 +1,17 @@
+{
+  "question": "In what year was the tallest fixed steel structure completed?",
+  "final_output": "<answer>2018</answer>",
+  "answer": "2018",
+  "seconds": 0.2,
+  "id": "bamboogle-58",
+  "reference_answer": [
+    "1988"
+  ],
+  "prediction": "2018",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

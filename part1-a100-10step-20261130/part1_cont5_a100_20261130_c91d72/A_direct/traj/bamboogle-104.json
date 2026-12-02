@@ -1,0 +1,17 @@
+{
+  "question": "For which club did the winner of the 2007 Ballon d'Or play for in 2012?",
+  "final_output": "<answer>Real Madrid</answer>",
+  "answer": "Real Madrid",
+  "seconds": 0.1,
+  "id": "bamboogle-104",
+  "reference_answer": [
+    "Real Madrid"
+  ],
+  "prediction": "Real Madrid",
+  "correct": true,
+  "reason": "exact_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

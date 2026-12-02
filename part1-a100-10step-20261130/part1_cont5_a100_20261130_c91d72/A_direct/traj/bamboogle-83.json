@@ -1,0 +1,17 @@
+{
+  "question": "Who produced the longest running video game franchise?",
+  "final_output": "<answer>The longest-running video game franchise is currently \"Pac-Man,\" which was first released in 1980 and is still producing new games and media to this day.</answer>",
+  "answer": "The longest-running video game franchise is currently \"Pac-Man,\" which was first released in 1980 and is still producing new games and media to this day.",
+  "seconds": 0.6,
+  "id": "bamboogle-83",
+  "reference_answer": [
+    "MECC"
+  ],
+  "prediction": "The longest-running video game franchise is currently \"Pac-Man,\" which was first released in 1980 and is still producing new games and media to this day.",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

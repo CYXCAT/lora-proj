@@ -1,0 +1,17 @@
+{
+  "question": "Who was the first African American mayor of the most populous city in the United States?",
+  "final_output": "<answer>David Dinkins was the first African American mayor of New York City, which is the most populous city in the United States. He served from 1990 to 1993.</answer>",
+  "answer": "David Dinkins was the first African American mayor of New York City, which is the most populous city in the United States. He served from 1990 to 1993.",
+  "seconds": 0.8,
+  "id": "bamboogle-3",
+  "reference_answer": [
+    "David Dinkins"
+  ],
+  "prediction": "David Dinkins was the first African American mayor of New York City, which is the most populous city in the United States. He served from 1990 to 1993.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

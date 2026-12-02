@@ -1,0 +1,17 @@
+{
+  "question": "What's the capital of the state that Harvard University is in?",
+  "final_output": "<answer>Boston</answer>",
+  "answer": "Boston",
+  "seconds": 0.1,
+  "id": "bamboogle-112",
+  "reference_answer": [
+    "Boston"
+  ],
+  "prediction": "Boston",
+  "correct": true,
+  "reason": "exact_match",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

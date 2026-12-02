@@ -1,0 +1,15 @@
+{
+  "question": "Ivy has 2002 sundresses. Ivy went to beach. John takes 1954 sundresses from Ivy. In the museum, it has 564 erasers. Olivia gives 229 pens from Ivy. Olivia gives 1139 shirts to Ivy. John went to beach too, with 2002 pencils. Olivia went to museum instead. Ivy takes 1139 pens to John. John moved to museum later. How many clothes does Ivy have? Give the final numeric answer.",
+  "final_output": "<answer>2002</answer>",
+  "answer": "2002",
+  "seconds": 1.6,
+  "id": "story-validation-14",
+  "reference_answer": "1187",
+  "prediction": "2002",
+  "correct": false,
+  "reason": "numeric_mismatch",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

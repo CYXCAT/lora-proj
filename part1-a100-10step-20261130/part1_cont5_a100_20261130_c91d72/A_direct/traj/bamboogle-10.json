@@ -1,0 +1,17 @@
+{
+  "question": "When was the company that built the first steam locomotive to carry passengers on a public rail line founded?",
+  "final_output": "<answer>1763</answer>",
+  "answer": "1763",
+  "seconds": 0.2,
+  "id": "bamboogle-10",
+  "reference_answer": [
+    "1823"
+  ],
+  "prediction": "1763",
+  "correct": false,
+  "reason": "llm_false",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}

@@ -1,0 +1,17 @@
+{
+  "question": "Who founded the city where the founder of geometry lived?",
+  "final_output": "<answer>The city where the founder of geometry, Euclid, lived is Alexandria, Egypt. Alexandria was founded in 331 BCE by Alexander the Great.</answer>",
+  "answer": "The city where the founder of geometry, Euclid, lived is Alexandria, Egypt. Alexandria was founded in 331 BCE by Alexander the Great.",
+  "seconds": 0.5,
+  "id": "bamboogle-35",
+  "reference_answer": [
+    "Alexander the Great"
+  ],
+  "prediction": "The city where the founder of geometry, Euclid, lived is Alexandria, Egypt. Alexandria was founded in 331 BCE by Alexander the Great.",
+  "correct": true,
+  "reason": "llm_true",
+  "n_steps": 0,
+  "hit_max_steps": false,
+  "errors": [],
+  "tool_steps": {}
+}
