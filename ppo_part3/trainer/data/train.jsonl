@@ -1,0 +1,8 @@
+{"environment":"CartPole-v1","instruction":"Describe the policy output tensor shape for a discrete action policy with observation dimension 4 and hidden size 64.","target":"The final policy layer has shape [2, 64], producing one logit for each of the two actions."}
+{"environment":"Acrobot-v1","instruction":"State the number of discrete actions in Acrobot-v1.","target":"Acrobot-v1 has three discrete actions."}
+{"environment":"LunarLander-v3","instruction":"State the number of actions in the discrete LunarLander policy.","target":"The policy outputs four action logits."}
+{"environment":"InvertedPendulum-v5","instruction":"What does a continuous policy output before clipping?","target":"It outputs a Gaussian action mean and a learned log standard deviation."}
+{"environment":"Reacher-v5","instruction":"Why must continuous actions be clipped before env.step?","target":"The environment requires actions to remain inside its Box action bounds."}
+{"environment":"CartPole-v1","instruction":"What is the purpose of the final policy logits?","target":"They define preferences over actions and are converted to a categorical distribution."}
+{"environment":"Acrobot-v1","instruction":"What should be checked after loading generated weights?","target":"Check parameter names, tensor shapes, finite values, and deterministic evaluation."}
+{"environment":"LunarLander-v3","instruction":"What is held constant when comparing PPO and a weight editor?","target":"The environment version, seeds, episode budget, policy interface, and evaluation protocol."}

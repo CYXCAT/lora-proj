@@ -1,0 +1,21 @@
+{
+  "id": "resp_06426e4c7e8240a5006b15b9f2b12487d2b083cbb6805867d3",
+  "model": "gpt-6.2-astra",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 326,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 10254,
+    "output_tokens_details": {
+      "reasoning_tokens": 28
+    },
+    "total_tokens": 10580
+  }
+}

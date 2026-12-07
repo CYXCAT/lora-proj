@@ -1,0 +1,35 @@
+Generate a policy from scratch. You cannot access Gymnasium, run rollouts, use rewards, use PPO weights, call tools, request feedback, or use gradient updates. Return only valid JSON with format full_policy_v1, the same env_id, and a complete weights object containing every parameter below. Every shape must match exactly and all values must be finite decimal numbers.
+{
+  "format": "strict_policy_spec_v1",
+  "env_id": "Acrobot-v1",
+  "obs_dim": 6,
+  "hidden": 64,
+  "activation": "tanh",
+  "action_space": {
+    "type": "discrete",
+    "n": 3
+  },
+  "parameters": {
+    "net.0.weight": [
+      64,
+      6
+    ],
+    "net.0.bias": [
+      64
+    ],
+    "net.2.weight": [
+      64,
+      64
+    ],
+    "net.2.bias": [
+      64
+    ],
+    "net.4.weight": [
+      3,
+      64
+    ],
+    "net.4.bias": [
+      3
+    ]
+  }
+}

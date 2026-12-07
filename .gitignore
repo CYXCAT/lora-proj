@@ -2,8 +2,13 @@
 .env
 .env.*
 !.env.example
+*.env
+*.env.save
+*.env~
 .venv/
 venv/
+.part3-venv/
+.deps/
 
 # Python and notebook caches
 __pycache__/
@@ -33,6 +38,11 @@ results/
 rollouts/
 wandb/
 mlruns/
+
+# Local test fixtures and failed attempts. Keep the four official runs' text/JSON.
+/ppo_part3/strict/responses/CartPole-v1/
+/ppo_part3/strict/evaluations/CartPole-v1/
+/ppo_part3/strict/runs/*-expired-key/
 
 # Documentation
 *.md

@@ -1,0 +1,9 @@
+model_name: sshleifer/tiny-gpt2
+train: trainer/data/train.jsonl
+eval: trainer/data/eval.jsonl
+max_steps: 1
+batch_size: 1
+max_length: 256
+lora_r: 4
+lora_alpha: 8
+target_modules: [c_attn]

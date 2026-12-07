@@ -1,0 +1,35 @@
+Generate a policy from scratch. You cannot access Gymnasium, run rollouts, use rewards, use PPO weights, call tools, request feedback, or use gradient updates. Return only valid JSON with format full_policy_v1, the same env_id, and a complete weights object containing every parameter below. Every shape must match exactly and all values must be finite decimal numbers.
+{
+  "format": "strict_policy_spec_v1",
+  "env_id": "LunarLander-v3",
+  "obs_dim": 8,
+  "hidden": 128,
+  "activation": "tanh",
+  "action_space": {
+    "type": "discrete",
+    "n": 4
+  },
+  "parameters": {
+    "net.0.weight": [
+      128,
+      8
+    ],
+    "net.0.bias": [
+      128
+    ],
+    "net.2.weight": [
+      128,
+      128
+    ],
+    "net.2.bias": [
+      128
+    ],
+    "net.4.weight": [
+      4,
+      128
+    ],
+    "net.4.bias": [
+      4
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{"environment":"CartPole-v1","instruction":"How is a deterministic discrete action selected?","target":"Select the action with the largest policy logit."}
+{"environment":"Reacher-v5","instruction":"What metric should be reported for repeated evaluation?","target":"Report mean return and standard deviation over the fixed episodes."}
+{"environment":"InvertedPendulum-v5","instruction":"What does a LoRA checkpoint contain?","target":"It contains the trained adapter parameters and tokenizer/configuration needed to reload them."}
+{"environment":"Acrobot-v1","instruction":"What must not be sent back to a one-shot weight editor?","target":"Do not send rollout rewards, trajectories, or iterative environment feedback."}

@@ -1,0 +1,47 @@
+{
+  "format": "strict_policy_spec_v1",
+  "env_id": "Reacher-v5",
+  "obs_dim": 10,
+  "hidden": 64,
+  "activation": "tanh",
+  "action_space": {
+    "type": "continuous",
+    "shape": [
+      2
+    ],
+    "low": [
+      -1.0,
+      -1.0
+    ],
+    "high": [
+      1.0,
+      1.0
+    ]
+  },
+  "parameters": {
+    "log_std": [
+      2
+    ],
+    "net.0.weight": [
+      64,
+      10
+    ],
+    "net.0.bias": [
+      64
+    ],
+    "net.2.weight": [
+      64,
+      64
+    ],
+    "net.2.bias": [
+      64
+    ],
+    "net.4.weight": [
+      2,
+      64
+    ],
+    "net.4.bias": [
+      2
+    ]
+  }
+}

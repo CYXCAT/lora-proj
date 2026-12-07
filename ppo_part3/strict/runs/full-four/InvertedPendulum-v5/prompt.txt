@@ -1,0 +1,47 @@
+Generate a policy from scratch. You cannot access Gymnasium, run rollouts, use rewards, use PPO weights, call tools, request feedback, or use gradient updates. Return only valid JSON with format full_policy_v1, the same env_id, and a complete weights object containing every parameter below. Every shape must match exactly and all values must be finite decimal numbers.
+{
+  "format": "strict_policy_spec_v1",
+  "env_id": "InvertedPendulum-v5",
+  "obs_dim": 4,
+  "hidden": 64,
+  "activation": "tanh",
+  "action_space": {
+    "type": "continuous",
+    "shape": [
+      1
+    ],
+    "low": [
+      -3.0
+    ],
+    "high": [
+      3.0
+    ]
+  },
+  "parameters": {
+    "log_std": [
+      1
+    ],
+    "net.0.weight": [
+      64,
+      4
+    ],
+    "net.0.bias": [
+      64
+    ],
+    "net.2.weight": [
+      64,
+      64
+    ],
+    "net.2.bias": [
+      64
+    ],
+    "net.4.weight": [
+      1,
+      64
+    ],
+    "net.4.bias": [
+      1
+    ]
+  }
+}
+Balance upright using horizontal cart force. Inputs: cart position, pole angle, cart velocity, angular velocity. Raw observations. Two tanh hidden layers. Discrete argmax or scaled tanh continuous mean. Use explicit nested arrays, including every zero.
